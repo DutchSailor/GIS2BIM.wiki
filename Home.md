@@ -4,7 +4,7 @@ GIStoBIM is a collection of custom nodes for the Dynamo visual programming envir
 It contains many Revit-related nodes, but also nodes for general purposes.
 
 ## Version
-Currently version 0.1 is released and hopefully a lot of new releases will come.
+Currently version is not released yet.
 
 ## Installation
 Installation is possible via the dynamo built-in package manager. Search for GIStoBIM.
