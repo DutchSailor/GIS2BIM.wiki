@@ -18,21 +18,22 @@ Geometry
 * SetImageWidth
 
 
-* GetLocationdataNetherlands
+## ## GetLocationdataNetherlands
 Gives Locationdata based on adress in the Netherlands.
 
-_Input_:
-**City
-**Streetname
-**HouseNumber
-_Output_:
-**RD-coordinate X
-**RD-coordinate Y
-**postalcode
-**sectie kadaster
-**perceel kadaster
-**longitude
-**latitude
+****Input****
+* City
+* Streetname
+* HouseNumber
+
+****Output****
+* RD-coordinate X
+* RD-coordinate Y
+* postalcode
+* sectie kadaster
+* perceel kadaster
+* longitude
+* latitude
 
 
 
