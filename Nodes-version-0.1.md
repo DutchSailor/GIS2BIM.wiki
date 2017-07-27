@@ -4,7 +4,6 @@
 * **WebrequestWMS**
 
 ### Import
-* ImportGEF
 * ImportGML
 
 ### Coördinates
@@ -19,9 +18,10 @@
 * CreateFamilyFromPolyCurves
 * FilterGML
 * PointInPolygon
+
+NextRelaease:
+* ImportGEF
 * CreateSoilLayers
-
-
 
 
 # Geoservices
