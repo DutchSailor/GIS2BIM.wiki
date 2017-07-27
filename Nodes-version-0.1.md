@@ -1,7 +1,7 @@
 ### Geoservices
 * **GeoservicesLibraryNetherlands**
 * **GetLocationdataNetherlands**
-* WebrequestWMS
+* **WebrequestWMS**
 
 ### Import
 * ImportGEF
@@ -15,11 +15,14 @@
 * **CreatePointsPolygonFromGMLxy**
 * **CreatePointsPolygonFromGMLxyz**
 * **CreateDetailLinesFromPolygons**
+* **SetImageWidth**
 * CreateFamilyFromPolyCurves
 * FilterGML
 * PointInPolygon
-* SetImageWidth
 * CreateSoilLayers
+
+
+
 
 # Geoservices
 
@@ -55,6 +58,23 @@ Gives Locationdata based on adress in the Netherlands.
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.GetLocationdataNetherlands.png]]
+
+
+## WebrequestWMS
+imports the result(image) of a webrequest based on WMS-protocol into a view in Revit
+
+****Input****
+* WMSwebrequest
+* boundingboxwidth[m]
+* view
+* tempfolder
+
+****Output****
+* watch image
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WebrequestWMS.png]]
+
 
 # Coördinates
 
@@ -142,3 +162,17 @@ Create detaillines from polygons in a view
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreateDetailLinesFromPolygons.png]]
+
+
+## SetImageWidth
+
+set width of imported raster image
+
+****Input****
+* imagename
+* imagewidth
+
+****Output****
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.SetImageWidth.png]]
