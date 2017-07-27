@@ -56,4 +56,6 @@ Create boundingboxstring in syntax to use in webrequests.
 ****Example****
 ![CreateBoundingBox](https://github.com/DutchSailor/GIStoBIM/nodes/0.1/images/GIStoBIM.CreateBoundingBox.png)
 
+![CreateBoundingBox](https://github.com/DutchSailor/GIStoBIM/TEST.png)
+
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/your_folder/image.png]]
