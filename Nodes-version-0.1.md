@@ -44,15 +44,12 @@ Gives Locationdata based on adress in the Netherlands.
 Create boundingboxstring in syntax to use in webrequests.
 
 ****Input****
-* City
-* Streetname
-* HouseNumber
+* boxWidth
+* boxHeight
+* coordinate X
+* coordinate Y
 
 ****Output****
-* RD-coordinate X
-* RD-coordinate Y
-* postalcode
-* sectie kadaster
-* perceel kadaster
-* longitude
-* latitude
+* boxstring
+
+****Example****
