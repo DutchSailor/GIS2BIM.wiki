@@ -3,9 +3,6 @@
 * **GetLocationdataNetherlands**
 * **WebrequestWMS**
 
-### Import
-* ImportGML
-
 ### Coördinates
 * **CreateBoundingBox**
 * **SetSharedCoordinate**
@@ -15,14 +12,7 @@
 * **CreatePointsPolygonFromGMLxyz**
 * **CreateDetailLinesFromPolygons**
 * **SetImageWidth**
-* CreateFamilyFromPolyCurves
-* FilterGML
-* PointInPolygon
-
-NextRelaease:
-* ImportGEF
-* CreateSoilLayers
-
+* **FilterGML**
 
 # Geoservices
 
@@ -176,3 +166,21 @@ set width of imported raster image
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.SetImageWidth.png]]
+
+## FilterGML
+
+filter GML-file based on boundingbox
+
+****Input****
+* gmlFile
+* XPATH
+* coordinateX
+* coordinateY
+* boundingboxWidthHeight
+
+****Output****
+* points
+* polycurves
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.FilterGML.png]]
