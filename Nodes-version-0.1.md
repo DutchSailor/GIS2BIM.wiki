@@ -37,7 +37,7 @@ Gives Locationdata based on adress in the Netherlands.
 * latitude
 
 ****Example****
-
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.GetLocationdataNetherlands.png]]
 
 
 ## CreateBoundingBox
@@ -54,8 +54,21 @@ Create boundingboxstring in syntax to use in webrequests.
 * boxstring
 
 ****Example****
-![CreateBoundingBox](https://github.com/DutchSailor/GIStoBIM/nodes/0.1/images/GIStoBIM.CreateBoundingBox.png)
-
-![CreateBoundingBox](https://github.com/DutchSailor/GIStoBIM/TEST.png)
-
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreateBoundingBox.png]]
+
+
+## SetSharedCoordinate
+
+Set shared coordinate/project basepoint
+
+****Input****
+* X
+* Y
+* Z
+* MeterstoMM
+
+****Output****
+
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.SetSharedCoordinate.png]]
