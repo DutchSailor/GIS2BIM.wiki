@@ -15,8 +15,8 @@
 ### Geometry
 * **CreatePointsPolygonFromGMLxy**
 * **CreatePointsPolygonFromGMLxyz**
-* CreateDetailLinesFromPolygon
-* CreateFamilyFromPolyCurve
+* **CreateDetailLinesFromPolygons**
+* CreateFamilyFromPolyCurves
 * FilterGML
 * PointInPolygon
 * SetImageWidth
@@ -89,6 +89,7 @@ Set shared coordinate/project basepoint
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.SetSharedCoordinate.png]]
 
+# Geometry
 
 ## CreatePointsPolygonFromGMLxy
 
@@ -125,3 +126,17 @@ Create points and polygons from a xml/gml-file with x,y and z value
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreatePointsPolygonFromGMLxyz.png]]
+
+## CreateDetailLinesFromPolygons
+
+Create detaillines from polygons in a view
+
+****Input****
+* view
+* linestyle
+* polycurves
+
+****Output****
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreateDetailLinesFromPolygons.png]]
