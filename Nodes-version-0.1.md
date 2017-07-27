@@ -1,14 +1,14 @@
-Geoservices
+### Geoservices
 * GeoservicesLibraryNetherlands
 * GetLocationdataNetherlands
 * WebrequestWFS
 * WebrequestWMS
 
-Coördinates
+### Coördinates
 * CreateBoundingBox
 * SetSurveyPoint
 
-Geometry
+### Geometry
 * CreatePointsPolygonFromGMLxy
 * CreatePointsPolygonFromGMLxyz
 * CreateDetailLinesFromPolygon
@@ -18,8 +18,30 @@ Geometry
 * SetImageWidth
 
 
-## ## GetLocationdataNetherlands
+## GetLocationdataNetherlands
 Gives Locationdata based on adress in the Netherlands.
+
+****Input****
+* City
+* Streetname
+* HouseNumber
+
+****Output****
+* RD-coordinate X(dutch coördinatesystem)
+* RD-coordinate Y(dutch coördinatesystem)
+* postalcode(dutch postalcode)
+* sectie kadaster(dutch landregistry code)
+* perceel kadaster(dutch landregistry code)
+* longitude
+* latitude
+
+****Example****
+
+
+
+## CreateBoundingBox
+
+Create boundingboxstring in syntax to use in webrequests.
 
 ****Input****
 * City
@@ -34,6 +56,3 @@ Gives Locationdata based on adress in the Netherlands.
 * perceel kadaster
 * longitude
 * latitude
-
-
-
