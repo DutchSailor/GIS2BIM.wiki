@@ -1,7 +1,6 @@
 ### Geoservices
 * **GeoservicesLibraryNetherlands**
 * **GetLocationdataNetherlands**
-* WebrequestWFS
 * WebrequestWMS
 
 ### Import
@@ -21,6 +20,8 @@
 * PointInPolygon
 * SetImageWidth
 * CreateSoilLayers
+
+# Geoservices
 
 ## GeoservicesLibraryNetherlands
 Library with multiple webadresses which can be used for WFS and WMS webrequests
@@ -55,6 +56,7 @@ Gives Locationdata based on adress in the Netherlands.
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.GetLocationdataNetherlands.png]]
 
+# Coördinates
 
 ## CreateBoundingBox
 
