@@ -4,6 +4,7 @@
 * WebrequestWFS
 * WebrequestWMS
 
+
 ### Coördinates
 * CreateBoundingBox
 * SetSurveyPoint
@@ -53,4 +54,4 @@ Create boundingboxstring in syntax to use in webrequests.
 * boxstring
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/nodes/0.1/images/GIStoBIM.CreateBoundingBox.png|alt=octocat]]
+![CreateBoundingBox](https://github.com/DutchSailor/GIStoBIM/nodes/0.1/images/GIStoBIM.CreateBoundingBox.png)
