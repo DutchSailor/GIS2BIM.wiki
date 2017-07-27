@@ -4,19 +4,23 @@
 * WebrequestWFS
 * WebrequestWMS
 
+### Import
+* ImportGEF
+* ImportGML
 
 ### Coördinates
 * **CreateBoundingBox**
 * **SetSharedCoordinate**
 
 ### Geometry
-* CreatePointsPolygonFromGMLxy
-* CreatePointsPolygonFromGMLxyz
+* **CreatePointsPolygonFromGMLxy**
+* **CreatePointsPolygonFromGMLxyz**
 * CreateDetailLinesFromPolygon
 * CreateFamilyFromPolyCurve
 * FilterGML
 * PointInPolygon
 * SetImageWidth
+* CreateSoilLayers
 
 ## GeoservicesLibraryNetherlands
 Library with multiple webadresses which can be used for WFS and WMS webrequests
@@ -84,3 +88,40 @@ Set shared coordinate/project basepoint
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.SetSharedCoordinate.png]]
+
+
+## CreatePointsPolygonFromGMLxy
+
+Create points and polygons from a xml/gml-file
+
+****Input****
+* xml
+* xmltagname
+* deltaX
+* deltaY
+* connectpolygon
+
+****Output****
+* points
+* polygons
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreatePointsPolygonFromGMLxy.png]]
+
+## CreatePointsPolygonFromGMLxyz
+
+Create points and polygons from a xml/gml-file with x,y and z value
+
+****Input****
+* xml
+* xmltagname
+* deltaX
+* deltaY
+* connectpolygon
+
+****Output****
+* points
+* polygons
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreatePointsPolygonFromGMLxyz.png]]
