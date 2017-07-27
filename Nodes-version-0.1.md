@@ -1,13 +1,13 @@
 ### Geoservices
-* GeoservicesLibraryNetherlands
-* GetLocationdataNetherlands
+* **GeoservicesLibraryNetherlands**
+* **GetLocationdataNetherlands**
 * WebrequestWFS
 * WebrequestWMS
 
 
 ### Coördinates
-* CreateBoundingBox
-* SetSharedCoordinate
+* **CreateBoundingBox**
+* **SetSharedCoordinate**
 
 ### Geometry
 * CreatePointsPolygonFromGMLxy
@@ -17,6 +17,18 @@
 * FilterGML
 * PointInPolygon
 * SetImageWidth
+
+## GeoservicesLibraryNetherlands
+Library with multiple webadresses which can be used for WFS and WMS webrequests
+
+****Input****
+* Boundingboxstring
+
+****Output****
+* Webrequests WMS/WFS
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.GeoservicesLibraryNetherlands.png]]
 
 
 ## GetLocationdataNetherlands
