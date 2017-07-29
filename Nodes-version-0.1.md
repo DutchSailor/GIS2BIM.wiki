@@ -8,7 +8,7 @@
 * **CreateBoundingBox**
 * **SetSharedCoordinate**
 * **GetMortonCodeCoordinate**
-* **CreatePointFromGML
+* **CreatePointFromGML**
 
 ### Geometry
 * **CreatePointsPolygonFromGMLxy**
@@ -18,6 +18,9 @@
 * **FilterGML**
 * **Kadaster**
 * BAG
+* CreateSiteFamilyFromPolygon
+* PopulateSiteFamilyWithBAGData
+* PopulateSiteFamilyWithAddionalData
 
 # Geoservices
 
