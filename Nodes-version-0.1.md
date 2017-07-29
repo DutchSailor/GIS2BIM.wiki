@@ -224,14 +224,17 @@ filter GML-file based on boundingbox
 
 ## Kadaster
 
-all sorts of options to do with kadaster-data
+draw propertylines and place streetnames and housenumbers from the dutch kadaster
 
 ****Input****
-* link
-*
+* link webrequest kadaderannotation
+* deltaX
+* deltaY
+* view
+* texttypeHousenumber
+* texttypeStreetname
 
 ****Output****
-* 
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.Kadaster.png]]
