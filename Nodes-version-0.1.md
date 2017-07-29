@@ -2,13 +2,12 @@
 * **GeoservicesLibraryNetherlands**
 * **GetLocationdataNetherlands**
 * **WebrequestWMS**
-* **DownloadBGTdata**
+* DownloadBGTdata
 
 ### Coördinates
 * **CreateBoundingBox**
 * **SetSharedCoordinate**
 * **GetMortonCodeCoordinate**
-
 
 ### Geometry
 * **CreatePointsPolygonFromGMLxy**
@@ -16,6 +15,8 @@
 * **CreateDetailLinesFromPolygons**
 * **SetImageWidth**
 * **FilterGML**
+* Kadaster
+* BAG
 
 # Geoservices
 
@@ -220,3 +221,17 @@ filter GML-file based on boundingbox
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.FilterGML.png]]
+
+## Kadaster
+
+all sorts of options to do with kadaster-data
+
+****Input****
+* link
+*
+
+****Output****
+* 
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.Kadaster.png]]
