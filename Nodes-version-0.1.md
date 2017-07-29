@@ -2,10 +2,13 @@
 * **GeoservicesLibraryNetherlands**
 * **GetLocationdataNetherlands**
 * **WebrequestWMS**
+* **DownloadBGTdata**
 
 ### Coördinates
 * **CreateBoundingBox**
 * **SetSharedCoordinate**
+* **GetMortonCodeCoordinate
+
 
 ### Geometry
 * **CreatePointsPolygonFromGMLxy**
@@ -100,6 +103,25 @@ Set shared coordinate/project basepoint
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.SetSharedCoordinate.png]]
+
+## GetMortonCodeCoordinate
+
+Get mortoncode given 2 coordinates and tiledimension.
+For more information check: https://en.wikipedia.org/wiki/Z-order
+
+****Input****
+* X
+* Y
+* modX
+* modY
+* tileDimension
+
+****Output****
+* Z
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.GetMortonCodeCoordinate.png]]
+
 
 # Geometry
 
