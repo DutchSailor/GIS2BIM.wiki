@@ -8,6 +8,7 @@
 * **CreateBoundingBox**
 * **SetSharedCoordinate**
 * **GetMortonCodeCoordinate**
+* **CreatePointFromGML
 
 ### Geometry
 * **CreatePointsPolygonFromGMLxy**
@@ -15,7 +16,7 @@
 * **CreateDetailLinesFromPolygons**
 * **SetImageWidth**
 * **FilterGML**
-* Kadaster
+* **Kadaster**
 * BAG
 
 # Geoservices
@@ -137,6 +138,21 @@ For more information check: https://en.wikipedia.org/wiki/Z-order
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.GetMortonCodeCoordinate.png]]
 
+## CreatePointFromGML
+
+Create Points from space seperated GML
+
+****Input****
+* XML
+* Tagname
+* modX
+* modY
+
+****Output****
+* points
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreatePointFromGML.png]]
 
 # Geometry
 
@@ -224,15 +240,18 @@ filter GML-file based on boundingbox
 
 ## Kadaster
 
-draw propertylines and place streetnames and housenumbers from the dutch kadaster
+Place textnotes for housenumbers, percelen and streetnames from the dutch kadaster
 
 ****Input****
-* link webrequest kadaderannotation
+* URLWebrequestKadastraleAnnotatie
 * deltaX
 * deltaY
 * view
 * texttypeHousenumber
 * texttypeStreetname
+* texttypePerceel
+* URLWebrequestKadastraleGrenzen
+* PercelenAnnotatie
 
 ****Output****
 
