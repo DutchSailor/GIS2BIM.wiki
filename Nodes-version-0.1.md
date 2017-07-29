@@ -7,7 +7,7 @@
 ### Coördinates
 * **CreateBoundingBox**
 * **SetSharedCoordinate**
-* **GetMortonCodeCoordinate
+* **GetMortonCodeCoordinate**
 
 
 ### Geometry
@@ -60,6 +60,20 @@ imports the result(image) of a webrequest based on WMS-protocol into a view in R
 * WMSwebrequest
 * boundingboxwidth[m]
 * view
+* tempfolder
+
+****Output****
+* watch image
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WebrequestWMS.png]]
+
+## DownloadBGTData
+
+Create downloadlink and download BGT als GML to a certain folder. And unzip the file
+
+****Input****
+* mortoncode
 * tempfolder
 
 ****Output****
