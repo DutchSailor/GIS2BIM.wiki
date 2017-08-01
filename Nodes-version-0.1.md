@@ -2,7 +2,10 @@
 * **GeoservicesLibraryNetherlands**
 * **GetLocationdataNetherlands**
 * **WebrequestWMS**
-* DownloadBGTdata
+* **DownloadBGTdata**
+
+Files
+*UnzipFile
 
 ### Coördinates
 * **CreateBoundingBox**
@@ -82,10 +85,10 @@ Create downloadlink and download BGT als GML to a certain folder. And unzip the 
 * tempfolder
 
 ****Output****
-* watch image
+* filelocation
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WebrequestWMS.png]]
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadBGTData.png]]
 
 
 # Coördinates
