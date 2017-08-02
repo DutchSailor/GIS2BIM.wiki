@@ -12,6 +12,7 @@
 * **SetSharedCoordinate**
 * **GetMortonCodeCoordinate**
 * **CreatePointFromGML**
+* GetMapNumberFromShapefile
 
 ### Geometry
 * **CreatePointsPolygonFromGMLxy**
@@ -26,6 +27,7 @@
 * CreateSiteFamilyFromPolygon
 * PopulateSiteFamilyWithBAGData
 * PopulateSiteFamilyWithAddionalData
+* VectoriseImage
 
 # Geoservices
 
