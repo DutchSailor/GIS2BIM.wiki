@@ -258,20 +258,32 @@ filter GML-file based on boundingbox
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.FilterGML.png]]
 
-## Kadaster
+## KadasterPercelen
 
-Place textnotes for housenumbers, percelen and streetnames from the dutch kadaster
+Place textnotes for percelen from the dutch kadaster
 
 ****Input****
-* URLWebrequestKadastraleAnnotatie
+* URLWebrequestKadasterPerceel
 * deltaX
 * deltaY
 * view
-* texttypeHousenumber
-* texttypeStreetname
 * texttypePerceel
-* URLWebrequestKadastraleGrenzen
-* PercelenAnnotatie
+
+****Output****
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.Kadaster.png]]
+
+## KadasterHouseNumbers
+
+Place textnotes for housenumbers from the dutch kadaster
+
+****Input****
+* URLWebrequestKadasterAnnotation
+* deltaX
+* deltaY
+* view
+* texttypePerceel
 
 ****Output****
 
