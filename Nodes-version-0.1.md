@@ -5,7 +5,7 @@
 * **DownloadBGTdata**
 
 ### Files
-* UnzipFile
+* **UnzipFile**
 
 ### Coördinates
 * **CreateBoundingBox**
@@ -89,6 +89,20 @@ Create downloadlink and download BGT als GML to a certain folder. And unzip the 
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadBGTData.png]]
+
+# Files
+
+## UnzipFile
+Unzip zip-file 
+
+****Input****
+* FilePathZipFile
+* DirectoryToExtractTo
+
+****Output****
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.UnzipFile.png]]
 
 
 # Coördinates
