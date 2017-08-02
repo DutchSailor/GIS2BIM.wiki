@@ -19,8 +19,10 @@
 * **CreateDetailLinesFromPolygons**
 * **SetImageWidth**
 * **FilterGML**
-* **Kadaster**
-* BAG
+* **KadasterPercelen**
+* **KadasterHouseNumbers**
+* **BGT2D**
+* BGT3D
 * CreateSiteFamilyFromPolygon
 * PopulateSiteFamilyWithBAGData
 * PopulateSiteFamilyWithAddionalData
