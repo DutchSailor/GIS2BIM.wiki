@@ -4,8 +4,8 @@
 * **WebrequestWMS**
 * **DownloadBGTdata**
 
-Files
-*UnzipFile
+### Files
+* UnzipFile
 
 ### Coördinates
 * **CreateBoundingBox**
