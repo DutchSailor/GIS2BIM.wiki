@@ -302,3 +302,15 @@ Place textnotes for housenumbers from the dutch kadaster
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.Kadaster.png]]
+
+## BGT2D
+
+ntb
+
+****Input****
+ntb
+
+****Output****
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.BGT2D.png]]
