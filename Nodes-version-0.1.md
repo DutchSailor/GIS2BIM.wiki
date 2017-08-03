@@ -6,38 +6,38 @@ Mapstructure in concept
 * **CreateBoundingBox**
 * **GetMortonCodeCoordinate**
 
-###WMS
+##WMS
 * **WebrequestWMS**
 * **SetImageWidth**
 * VectoriseImage
 
-###Coordinates
+##Coordinates
 * **SetSharedCoordinate**
 
-###WFS
+##WFS
 * **CreatePointsPolygonFromGMLxy**
 * **CreatePointsPolygonFromGMLxyz**
 
-###Download
+##Download
 * **DownloadBGTdata**
 * **UnzipFile**
 * **FilterGML**
 * **CreatePointFromGML**
 
-###2D
+##2D
 * **KadasterPercelen**
 * **KadasterHouseNumbers**
 * **BGT2D**
 * **CreateDetailLinesFromPolygons**
 
-###3D
+##3D
 * BGT3D
 * Filter
 * CreateSiteFamilyFromPolygon
 * PopulateSiteFamilyWithBAGData
 * PopulateSiteFamilyWithAddionalData
 
-###PointCloud
+##PointCloud
 * GetMapNumberFromShapefile
 * FilterPointClod
 * PTStoPoints
