@@ -1,35 +1,50 @@
+Mapstructure in concept
+
 ### Geoservices
 * **GeoservicesLibraryNetherlands**
 * **GetLocationdataNetherlands**
-* **WebrequestWMS**
-* **DownloadBGTdata**
-
-### Files
-* **UnzipFile**
-
-### Coördinates
 * **CreateBoundingBox**
-* **SetSharedCoordinate**
 * **GetMortonCodeCoordinate**
-* **CreatePointFromGML**
-* GetMapNumberFromShapefile
 
-### Geometry
+###WMS
+* **WebrequestWMS**
+* **SetImageWidth**
+* VectoriseImage
+
+###Coordinates
+* **SetSharedCoordinate**
+
+###WFS
 * **CreatePointsPolygonFromGMLxy**
 * **CreatePointsPolygonFromGMLxyz**
-* **CreateDetailLinesFromPolygons**
-* **SetImageWidth**
+
+###Download
+* **DownloadBGTdata**
+* **UnzipFile**
 * **FilterGML**
+* **CreatePointFromGML**
+
+###2D
 * **KadasterPercelen**
 * **KadasterHouseNumbers**
 * **BGT2D**
+* **CreateDetailLinesFromPolygons**
+
+###3D
 * BGT3D
+* Filter
 * CreateSiteFamilyFromPolygon
 * PopulateSiteFamilyWithBAGData
 * PopulateSiteFamilyWithAddionalData
-* VectoriseImage
 
-# Geoservices
+###PointCloud
+* GetMapNumberFromShapefile
+* FilterPointClod
+* PTStoPoints
+
+
+
+
 
 ## GeoservicesLibraryNetherlands
 Library with multiple webadresses which can be used for WFS and WMS webrequests
@@ -94,8 +109,6 @@ Create downloadlink and download BGT als GML to a certain folder. And unzip the 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadBGTData.png]]
 
-# Files
-
 ## UnzipFile
 Unzip zip-file 
 
@@ -108,8 +121,6 @@ Unzip zip-file
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.UnzipFile.png]]
 
-
-# Coördinates
 
 ## CreateBoundingBox
 
@@ -177,8 +188,6 @@ Create Points from space seperated GML
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreatePointFromGML.png]]
-
-# Geometry
 
 ## CreatePointsPolygonFromGMLxy
 
