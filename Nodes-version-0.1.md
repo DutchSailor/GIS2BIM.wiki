@@ -9,44 +9,33 @@ Mapstructure in concept
 * **BGT2D**
 * **GetMapNumberAHN**
 
-### Geoservices
+### Webrequest
 * **CreateBoundingBox**
 * **GetMortonCodeCoordinate**
-
-### WMS
 * **WebrequestWMS**
 * **SetImageWidth**
-* VectoriseImage
+* **UnzipFile**
+
+### Geometry
+* **CreatePointsPolygonFromGMLxy**
+* **CreatePointsPolygonFromGMLxyz**
+* **FilterGML**
+* **CreatePointFromGML**
+
+### Pointcloud
+* FilterPointCloud
+* PTStoPoints
 
 ### Coordinates
 * **SetSharedCoordinate**
 
-### WFS
-* **CreatePointsPolygonFromGMLxy**
-* **CreatePointsPolygonFromGMLxyz**
-
-### Download
-* **UnzipFile**
-* **FilterGML**
-* **CreatePointFromGML**
-
-### 2D
+### Other
 * **CreateDetailLinesFromPolygons**
-
-### 3D
 * BGT3D
-* Filter
 * CreateSiteFamilyFromPolygon
 * PopulateSiteFamilyWithBAGData
 * PopulateSiteFamilyWithAddionalData
-
-### PointCloud
-
-* FilterPointCloud
-* PTStoPoints
-
-
-
+* VectoriseImage
 
 
 ## GeoservicesLibraryNetherlands
