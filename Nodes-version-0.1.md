@@ -158,7 +158,7 @@ Set shared coordinate/project basepoint
 ## GetMortonCodeCoordinate
 
 Get mortoncode given 2 coordinates and tiledimension.
-For more information check: https://en.wikipedia.org/wiki/Z-order
+For more information check: https://en.wikipedia.org/wiki/Z-order_curve
 
 ****Input****
 * X
