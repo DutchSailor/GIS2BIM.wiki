@@ -39,7 +39,7 @@ Mapstructure in concept
 
 ### PointCloud
 * GetMapNumberFromShapefile
-* FilterPointClod
+* FilterPointCloud
 * PTStoPoints
 
 
