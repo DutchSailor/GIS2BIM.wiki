@@ -12,7 +12,7 @@ Mapstructure in concept
 * PopulateSiteFamilyWithBAGData
 * PopulateSiteFamilyWithAddionalData
 
-### Webrequest
+### WebrequestActions
 * **CreateBoundingBox**
 * **GetMortonCodeCoordinate**
 * **WebrequestWMS**
