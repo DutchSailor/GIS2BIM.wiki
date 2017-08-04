@@ -1,8 +1,8 @@
 ### DutchGeo
 * **GeoservicesLibraryNetherlands**
 * **WMTSScaleSetNetherlands**
-* WMTSZoomLevelTileRow
-* WMTSGeoservicesLibraryNetherlands
+* **WMTSGeoservicesLibraryNetherlands**
+* WMTSLayersNetherlands
 * **GetLocationdataNetherlands**
 * **DownloadBGTdata**
 * **KadasterPercelen**
@@ -18,7 +18,7 @@
 * **GetMortonCodeCoordinate**
 * **WebrequestWMS**
 * WebrequestWMTS
-
+* **WMTSZoomLevelTileRow**
 * **SetImageWidth**
 * **UnzipFile**
 
@@ -346,15 +346,28 @@ WMTS=Web Map Tile Service
 Library with webrequests of WMTS-services in the Netherlands
 
 ****Input****
-* rdx
-* rdy
-* boundingboxwidth[m]
+* TileRow
+* TileColumn
+* Zoomlevel
+* Layer
 
 ****Output****
-* urls
+* url
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSGeoservicesLibraryNetherlands.png]]
+
+## WMTSLayersNetherlands
+WMTS=Web Map Tile Service
+
+Library with layers for webrequests of WMTS-services in the Netherlands
+
+****Output****
+* layers
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSLayersNetherlands.png]]
+
 
 ## WMTSScaleSetNetherlands
 
