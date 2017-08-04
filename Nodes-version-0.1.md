@@ -310,13 +310,13 @@ ntb
 ## DownloadAHN
 
 ****Input****
-*URLwebrequest
+* URLwebrequest
 
 ****Output****
-*mapindexnumbers
-*downloadlinkAHN2_gefilterd
-*downloadlinkAHN2_uitgefilterd
-*downloadlinkAHN3
+* mapindexnumbers
+* downloadlinkAHN2_gefilterd
+* downloadlinkAHN2_uitgefilterd
+* downloadlinkAHN3
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadAHN.png]]
