@@ -14,6 +14,7 @@
 * **CreateBoundingBox**
 * **GetMortonCodeCoordinate**
 * **WebrequestWMS**
+* WebrequestWMTS
 * **SetImageWidth**
 * **UnzipFile**
 
@@ -318,3 +319,20 @@ ntb
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadAHN.png]]
+
+## WebrequestWMTS
+WMTS=Web Map Tile Service
+imports the result(images) of a webrequest based on WMTS-protocol into a view in Revit
+
+****Input****
+* WMTSwebrequest
+* boundingboxwidth[m]
+* view
+* tempfolder
+
+****Output****
+* watch image
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WebrequestWMTS.png]]
+
