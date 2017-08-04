@@ -7,7 +7,7 @@ Mapstructure in concept
 * **KadasterPercelen**
 * **KadasterHouseNumbers**
 * **BGT2D**
-* **GetMapNumberAHN**
+* **DownloadAHN**
 
 ### Webrequest
 * **CreateBoundingBox**
@@ -307,15 +307,16 @@ ntb
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.BGT2D.png]]
 
-## GetMapNumberAHN
+## DownloadAHN
 
 ****Input****
-*rdx
-*rdy
-*bbox
+*URLwebrequest
 
 ****Output****
-*MapNumberAHN
+*mapindexnumbers
+*downloadlinkAHN2_gefilterd
+*downloadlinkAHN2_uitgefilterd
+*downloadlinkAHN3
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.GetMapNumberAHN.png]]
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadAHN.png]]
