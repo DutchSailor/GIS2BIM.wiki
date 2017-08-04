@@ -1,5 +1,6 @@
 ### DutchGeo
 * **GeoservicesLibraryNetherlands**
+* WMTSGeoservicesLibraryNetherlands
 * **GetLocationdataNetherlands**
 * **DownloadBGTdata**
 * **KadasterPercelen**
@@ -15,6 +16,7 @@
 * **GetMortonCodeCoordinate**
 * **WebrequestWMS**
 * WebrequestWMTS
+
 * **SetImageWidth**
 * **UnzipFile**
 
