@@ -1,5 +1,7 @@
 ### DutchGeo
 * **GeoservicesLibraryNetherlands**
+* **WMTSScaleSetNetherlands**
+* WMTSZoomLevelTileRow
 * WMTSGeoservicesLibraryNetherlands
 * **GetLocationdataNetherlands**
 * **DownloadBGTdata**
@@ -337,4 +339,59 @@ imports the result(images) of a webrequest based on WMTS-protocol into a view in
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WebrequestWMTS.png]]
+
+
+## WMTSGeoservicesLibraryNetherlands
+WMTS=Web Map Tile Service
+Library with webrequests of WMTS-services in the Netherlands
+
+****Input****
+* rdx
+* rdy
+* boundingboxwidth[m]
+
+****Output****
+* urls
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSGeoservicesLibraryNetherlands.png]]
+
+## WMTSScaleSetNetherlands
+
+WMTS=Web Map Tile Service
+gives resolution, scaledenominator and number of tiles
+
+****Input****
+* Zoomlevel
+
+****Output****
+* Zoomlevel
+* Resolution
+* ScaleDenominator
+* NumberOfTiles
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSScaleSetNetherlands.png]]
+
+## WMTSZoomLevelTileRow
+
+WMTS=Web Map Tile Service
+gives the tilerow and tilecolumn for the WMTS webrequest
+
+****Input****
+* Zoomlevel
+* Resolution
+* NumberOfTiles
+* Xcorner
+* Ycorner
+* RDx
+* RDy
+* PixelWidth
+
+****Output****
+* TileRow
+* TileColumn
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSZoomLevelTileRow.png]]
 
