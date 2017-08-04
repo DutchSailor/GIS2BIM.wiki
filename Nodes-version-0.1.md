@@ -8,6 +8,9 @@ Mapstructure in concept
 * **KadasterHouseNumbers**
 * **BGT2D**
 * **DownloadAHN**
+* BGT3D
+* PopulateSiteFamilyWithBAGData
+* PopulateSiteFamilyWithAddionalData
 
 ### Webrequest
 * **CreateBoundingBox**
@@ -21,6 +24,8 @@ Mapstructure in concept
 * **CreatePointsPolygonFromGMLxyz**
 * **FilterGML**
 * **CreatePointFromGML**
+* **CreateDetailLinesFromPolygons**
+* CreateSiteFamilyFromPolygon
 
 ### Pointcloud
 * FilterPointCloud
@@ -30,11 +35,6 @@ Mapstructure in concept
 * **SetSharedCoordinate**
 
 ### Other
-* **CreateDetailLinesFromPolygons**
-* BGT3D
-* CreateSiteFamilyFromPolygon
-* PopulateSiteFamilyWithBAGData
-* PopulateSiteFamilyWithAddionalData
 * VectoriseImage
 
 
