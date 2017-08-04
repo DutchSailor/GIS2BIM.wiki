@@ -1,5 +1,3 @@
-Mapstructure in concept
-
 ### DutchGeo
 * **GeoservicesLibraryNetherlands**
 * **GetLocationdataNetherlands**
