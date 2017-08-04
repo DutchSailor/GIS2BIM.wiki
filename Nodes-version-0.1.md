@@ -2,7 +2,7 @@
 * **GeoservicesLibraryNetherlands**
 * **WMTSScaleSetNetherlands**
 * **WMTSGeoservicesLibraryNetherlands**
-* WMTSLayersNetherlands
+* **WMTSLayersNetherlands**
 * **GetLocationdataNetherlands**
 * **DownloadBGTdata**
 * **KadasterPercelen**
