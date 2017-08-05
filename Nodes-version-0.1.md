@@ -19,6 +19,7 @@
 * **WebrequestWMS**
 * WebrequestWMTS
 * **WMTSZoomLevelTileRow**
+* WMTSTileListFromBbox
 * **SetImageWidth**
 * **UnzipFile**
 
@@ -408,3 +409,21 @@ gives the tilerow and tilecolumn for the WMTS webrequest
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSZoomLevelTileRow.png]]
 
+## WMTSTileListFromBbox
+
+WMTS=Web Map Tile Service
+gives a list with tiles 
+
+****Input****
+* TileColumn
+* TileROw
+* bboxWidth
+* Resolution
+* PixelWidth
+
+****Output****
+* TileRows
+* TileColumns
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSTileListFromBbox.png]]
