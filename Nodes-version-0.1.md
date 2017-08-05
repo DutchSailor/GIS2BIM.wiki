@@ -19,7 +19,7 @@
 * **WebrequestWMS**
 * WebrequestWMTS
 * **WMTSZoomLevelTileRow**
-* WMTSTileListFromBbox
+* **WMTSTileListFromBbox**
 * **SetImageWidth**
 * **UnzipFile**
 
