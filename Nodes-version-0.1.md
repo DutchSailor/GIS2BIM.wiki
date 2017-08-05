@@ -422,6 +422,7 @@ gives a list with tiles
 * PixelWidth
 
 ****Output****
+* NumberOfTiles
 * TileRows
 * TileColumns
 
