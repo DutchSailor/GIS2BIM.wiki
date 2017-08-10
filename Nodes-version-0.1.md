@@ -428,3 +428,16 @@ gives a list with tiles
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSTileListFromBbox.png]]
+
+
+## WMTSCombineImages
+
+WMTS=Web Map Tile Service
+combine all tiles to 1 images
+
+****Input****
+
+****Output****
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSCombineImages.png]]
