@@ -20,7 +20,6 @@
 * WMTSCombineImages
 * WebrequestWMTS
 * ImportImageInView
-
 * **WMTSZoomLevelTileRow**
 * **WMTSTileListFromBbox**
 * **SetImageWidth**
