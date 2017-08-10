@@ -17,7 +17,10 @@
 * **CreateBoundingBox**
 * **GetMortonCodeCoordinate**
 * **WebrequestWMS**
+* WMTSCombineImages
 * WebrequestWMTS
+* ImportImageInView
+
 * **WMTSZoomLevelTileRow**
 * **WMTSTileListFromBbox**
 * **SetImageWidth**
@@ -441,3 +444,19 @@ combine all tiles to 1 images
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSCombineImages.png]]
+
+## ImportImageInView
+
+import image in view
+
+****Input****
+*ImageWidth
+*View
+*ImagePath
+*deltaX
+*deltaY
+
+****Output****
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.ImportImageInView.png]]
