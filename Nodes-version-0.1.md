@@ -333,12 +333,15 @@ imports the result(images) of a webrequest based on WMTS-protocol into a view in
 
 ****Input****
 * WMTSwebrequest
-* boundingboxwidth[m]
-* view
-* tempfolder
+* temppath
+* TileRow
+* TileColumn
+* Layer
+* Zoomlevel
 
 ****Output****
-* watch image
+* TileFiles
+* Layer
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WebrequestWMTS.png]]
@@ -395,9 +398,7 @@ WMTS=Web Map Tile Service
 gives the tilerow and tilecolumn for the WMTS webrequest
 
 ****Input****
-* Zoomlevel
 * Resolution
-* NumberOfTiles
 * Xcorner
 * Ycorner
 * RDx
@@ -407,6 +408,8 @@ gives the tilerow and tilecolumn for the WMTS webrequest
 ****Output****
 * TileRow
 * TileColumn
+* DeltaX
+* DeltaY
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSZoomLevelTileRow.png]]
@@ -438,9 +441,15 @@ WMTS=Web Map Tile Service
 combine all tiles to 1 images
 
 ****Input****
+* ImageList
+* TileRows
+* TileColumns
+* NumberOfPixels
+* Layer
 
 ****Output****
-
+* Watch Image
+* ImagePath
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSCombineImages.png]]
 
