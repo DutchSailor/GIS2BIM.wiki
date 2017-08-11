@@ -3,6 +3,7 @@
 * **WMTSScaleSetNetherlands**
 * **WMTSGeoservicesLibraryNetherlands**
 * **WMTSLayersNetherlands**
+* **WMTSRequestAndImport**
 * **GetLocationdataNetherlands**
 * **DownloadBGTdata**
 * **KadasterPercelen**
@@ -17,9 +18,9 @@
 * **CreateBoundingBox**
 * **GetMortonCodeCoordinate**
 * **WebrequestWMS**
-* WMTSCombineImages
-* WebrequestWMTS
-* ImportImageInView
+* **WMTSCombineImages**
+* **WebrequestWMTS**
+* **ImportImageInView**
 * **WMTSZoomLevelTileRow**
 * **WMTSTileListFromBbox**
 * **SetImageWidth**
@@ -458,13 +459,31 @@ combine all tiles to 1 images
 import image in view
 
 ****Input****
-*ImageWidth
-*View
-*ImagePath
-*deltaX
-*deltaY
+* ImageWidth
+* View
+* ImagePath
+* deltaX
+* deltaY
 
 ****Output****
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.ImportImageInView.png]]
+
+## WMTSRequestAndImport
+
+total node with WMTS webrequest and import of image in view
+
+****Input****
+* rdx
+* rdy
+* boundingboxwidth
+* zoomlevel
+* temppathFiles
+* view
+* layer
+
+****Output****
+* image
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSRequestAndImport.png]]
