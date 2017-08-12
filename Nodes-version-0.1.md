@@ -1,19 +1,3 @@
-### DutchGeo
-* **GeoservicesLibraryNetherlands**
-* **WMTSScaleSetNetherlands**
-* **WMTSGeoservicesLibraryNetherlands**
-* **WMTSLayersNetherlands**
-* **WMTSRequestAndImport**
-* **GetLocationdataNetherlands**
-* **DownloadBGTdata**
-* **KadasterPercelen**
-* **KadasterHouseNumbers**
-* **BGT2D**
-* **DownloadAHN**
-* BGT3D
-* PopulateSiteFamilyWithBAGData
-* PopulateSiteFamilyWithAddionalData
-
 ### WebrequestActions
 * **CreateBoundingBox**
 * **GetMortonCodeCoordinate**
@@ -44,6 +28,22 @@
 
 ### Other
 * VectoriseImage
+
+### DutchGeo
+* **GeoservicesLibraryNetherlands**
+* **WMTSScaleSetNetherlands**
+* **WMTSGeoservicesLibraryNetherlands**
+* **WMTSLayersNetherlands**
+* **WMTSRequestAndImport**
+* **GetLocationdataNetherlands**
+* **DownloadBGTdata**
+* **KadasterPercelen**
+* **KadasterHouseNumbers**
+* **BGT2D**
+* **DownloadAHN**
+* BGT3D
+* PopulateSiteFamilyWithBAGData
+* PopulateSiteFamilyWithAddionalData
 
 
 ## GeoservicesLibraryNetherlands
