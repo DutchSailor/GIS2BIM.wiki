@@ -503,9 +503,26 @@ gets coordinate from address with google API
 ****Output****
 * longitude
 * latitude
+* elevation
 * xml
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.GeocodingGoogleAPI.png]]
 
+## CreateBoundingBoxLATLONG
 
+create boundingbox with from lat/long coordinate in degrees
+
+****Input****
+* lat
+* long
+* width
+
+****Output****
+* West
+* East
+* South
+* North
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreateBoundingBoxLATLONG.png]]
