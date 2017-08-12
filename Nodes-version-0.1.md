@@ -25,6 +25,7 @@
 * **WMTSTileListFromBbox**
 * **SetImageWidth**
 * **UnzipFile**
+* **GeocodingGoogleAPI**
 
 ### Geometry
 * **CreatePointsPolygonFromGMLxy**
@@ -487,3 +488,24 @@ total node with WMTS webrequest and import of image in view
 * image
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSRequestAndImport.png]]
+
+## GeocodingGoogleAPI
+
+gets coordinate from address with google API
+
+****Input****
+* streetname
+* housenumber
+* place
+* country
+* google API key
+
+****Output****
+* longitude
+* latitude
+* xml
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.GeocodingGoogleAPI.png]]
+
+
