@@ -19,17 +19,9 @@
 * **FilterGML**
 * **CreatePointFromGML**
 * **CreateDetailLinesFromPolygons**
-* CreateSiteFamilyFromPolygon
-
-### Pointcloud
-* FilterPointCloud
-* PTStoPoints
 
 ### Coordinates
 * **SetSharedCoordinate**
-
-### Other
-* VectoriseImage
 
 ### DutchGeo
 * **GeoservicesLibraryNetherlands**
@@ -43,10 +35,6 @@
 * **KadasterHouseNumbers**
 * **BGT2D**
 * **DownloadAHN**
-
-* BGT3D
-* PopulateSiteFamilyWithBAGData
-* PopulateSiteFamilyWithAddionalData
 
 
 ## GeoservicesLibraryNetherlands
@@ -549,3 +537,23 @@ download openstreetmaps using de overpass API
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadOSM.png]]
+
+## DownloadAHN
+
+download AHNlinks
+
+****Input****
+* 
+* E
+* S
+* N
+* Filelocation
+
+****Output****
+* West
+* East
+* South
+* North
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadAHN.png]]
