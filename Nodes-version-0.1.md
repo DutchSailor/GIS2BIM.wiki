@@ -88,7 +88,7 @@ imports the result(image) of a webrequest based on WMS-protocol into a view in R
 
 ## DownloadBGTData
 
-Create downloadlink and download BGT als GML to a certain folder. And unzip the file
+Create downloadlink and download BGT als GML to a certain folder
 
 ****Input****
 * mortoncode
