@@ -537,23 +537,3 @@ download openstreetmaps using de overpass API
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadOSM.png]]
-
-## DownloadAHN
-
-download AHNlinks
-
-****Input****
-* 
-* E
-* S
-* N
-* Filelocation
-
-****Output****
-* West
-* East
-* South
-* North
-
-****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadAHN.png]]
