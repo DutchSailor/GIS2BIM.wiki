@@ -6,14 +6,17 @@
 * CreateSiteFamilyFromPolygon
 
 ### Pointcloud
-* FilterPointCloud
-* PTStoPoints
+* DownloadLASZIP
+* BuildCMD
+* RunCMD
+* LASZIPCommands 
+* CropFilterConvertLAZtoTXT
+* CourseAndImportTXTtoPoints
 
 ### Other
 * VectoriseImage
 * ImportGEFCPT
 * GEF3DSoillayers
-
 
 ### DutchGEO
 * BGT3D
