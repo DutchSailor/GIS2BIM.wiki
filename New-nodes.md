@@ -1,5 +1,6 @@
 ### WebrequestActions
-* 
+* GoogleMapsWMTSImport
+* GoogleEarthWMTSImport
 
 ### Geometry
 * CreateSiteFamilyFromPolygon
@@ -10,9 +11,14 @@
 
 ### Other
 * VectoriseImage
+* ImportGEFCPT
+* GEF3DSoillayers
+
 
 ### DutchGEO
 * BGT3D
 * ToposurfaceFromPointcloud
 * PopulateSiteFamilyWithBAGData
 * PopulateSiteFamilyWithAddionalData
+
+
