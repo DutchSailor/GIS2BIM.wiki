@@ -10,6 +10,8 @@
 * **SetImageWidth**
 * **UnzipFile**
 * **GeocodingGoogleAPI**
+* **CreateBoundingBoxLATLong**
+* **DownloadOSM**
 
 ### Geometry
 * **CreatePointsPolygonFromGMLxy**
@@ -526,3 +528,23 @@ create boundingbox with from lat/long coordinate in degrees
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreateBoundingBoxLATLONG.png]]
+
+## DownloadOSM
+
+download openstreetmaps using de overpass API
+
+****Input****
+* W
+* E
+* S
+* N
+* Filelocation
+
+****Output****
+* West
+* East
+* South
+* North
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadOSM.png]]
