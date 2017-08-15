@@ -11,6 +11,7 @@
 * RunCMD
 * LASZIPCommands 
 * CropFilterConvertLAZtoTXT
+* CropFilterConvertLAZtoLAS
 * CourseAndImportTXTtoPoints
 
 ### Other
