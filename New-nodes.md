@@ -15,8 +15,13 @@
 
 ### Other
 * VectoriseImage
+
+* RunCPythonFromIronPython
+
+### GEF
 * ImportGEFCPT
 * GEF3DSoillayers
+* ConnectMultipleGEFFiles
 
 ### DutchGEO
 * BGT3D
