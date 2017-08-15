@@ -6,7 +6,6 @@
 * CreateSiteFamilyFromPolygon
 
 ### Pointcloud
-* DownloadLASZIP
 * BuildCMD
 * RunCMD
 * LASZIPCommands 
