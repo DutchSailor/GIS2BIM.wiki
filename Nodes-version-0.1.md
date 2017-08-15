@@ -20,6 +20,9 @@
 * **CreatePointFromGML**
 * **CreateDetailLinesFromPolygons**
 
+### Pointcloud
+* **DownloadLASZIP**
+
 ### Coordinates
 * **SetSharedCoordinate**
 
@@ -537,3 +540,19 @@ download openstreetmaps using de overpass API
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadOSM.png]]
+
+## DownloadLASZIP
+
+download LASZIP
+http://www.laszip.org/ 
+https://github.com/LASzip/LASzip
+
+****Input****
+* Directory
+
+****Output****
+* FilePath laszip.exe
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadLASZIP.png]]
+
