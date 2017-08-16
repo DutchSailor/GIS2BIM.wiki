@@ -22,6 +22,8 @@
 
 ### Pointcloud
 * **DownloadLASZIP**
+* **BuildCMDLASZIP**
+* **LASZIPCommands**
 
 ### Coordinates
 * **SetSharedCoordinate**
@@ -556,3 +558,24 @@ https://github.com/LASzip/LASzip
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadLASZIP.png]]
 
+## LASZIPCommands
+
+commandline options for LASZIP
+
+****Input****
+****Output****
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.LASZIPCommands.png]]
+
+## BuildCMDLASZIP
+
+create scriptfile to run laszip
+
+****Input****
+* 
+
+****Output****
+* 
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.BuildCMDLASZIP.png]]
