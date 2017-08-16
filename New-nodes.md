@@ -6,16 +6,10 @@
 * CreateSiteFamilyFromPolygon
 
 ### Pointcloud
-* BuildCMD
-* RunCMD
-* LASZIPCommands 
-* CropFilterConvertLAZtoTXT
-* CropFilterConvertLAZtoLAS
-* CourseAndImportTXTtoPoints
+* PTStoPoints
 
 ### Other
 * VectoriseImage
-
 * RunCPythonFromIronPython
 
 ### GEF
@@ -28,5 +22,4 @@
 * ToposurfaceFromPointcloud
 * PopulateSiteFamilyWithBAGData
 * PopulateSiteFamilyWithAddionalData
-
 
