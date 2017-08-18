@@ -24,6 +24,7 @@
 * **DownloadLASZIP**
 * **BuildCMDLASZIP**
 * **LASZIPCommands**
+* **PTStoPoints**
 
 ### Coordinates
 * **SetSharedCoordinate**
@@ -579,3 +580,17 @@ create scriptfile to run laszip
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.BuildCMDLASZIP.png]]
+
+## PTStoPoints
+
+convert a pts-file(ascii) to dynamo points
+
+****Input****
+* 
+
+****Output****
+* 
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.PTStoPoints.png]]
+
