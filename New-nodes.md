@@ -6,7 +6,7 @@
 * CreateSiteFamilyFromPolygon
 
 ### Pointcloud
-* PTStoPoints
+* PointsToMesh
 
 ### Other
 * VectoriseImage
@@ -22,4 +22,3 @@
 * ToposurfaceFromPointcloud
 * PopulateSiteFamilyWithBAGData
 * PopulateSiteFamilyWithAddionalData
-
