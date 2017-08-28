@@ -2,6 +2,7 @@
 * GoogleMapsWMTSImport
 * GoogleEarthWMTSImport
 * SetTopoSurfaceMaterialWithImage
+* ArcGIS_RestAPI
 
 ### Geometry
 * CreateSiteFamilyFromPolygon
