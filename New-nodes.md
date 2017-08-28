@@ -14,7 +14,8 @@
 * RunCPythonFromIronPython
 
 ### GEF
-* GEF3DSoillayers
+* GEF2DGraph
+* ImportGEFUnderToposurface
 * ConnectMultipleGEFFiles
 
 ### DutchGEO
