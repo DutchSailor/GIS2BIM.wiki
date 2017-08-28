@@ -21,7 +21,8 @@
 * **CreateDetailLinesFromPolygons**
 
 ### Subsoil
-* **ImportGEFCPT
+* **ReadGEFCPT**
+* **GEFCPTTo3DSoilLayers**
 
 ### Pointcloud
 * **DownloadLASZIP**
@@ -635,7 +636,7 @@ https://publicwiki.deltares.nl/display/STREAM/GEF-CPT
 
 GEF3DSoillayers
 
-## ImportGEFCPT
+## ReadGEFCPT
 
 convert a GEF-file into soillayers. GEF=Geotechnical Exchange Format
 
@@ -659,12 +660,25 @@ https://publicwiki.deltares.nl/display/STREAM/GEF-CPT
 
 ****Output****
 * startDepthUniqueSoilLayers
-* thicknessUniqueSoilLayers
 * nameUniqueSoilLayers
 * pressureFromGEF
 * frictionRatioFromGEF
-* frictionFromGEF
-
+* soillayerFromGEF
 
 ****Example****
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.ImportGEFCPT.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.ReadGEFCPT.png]]
+
+## GEFCPTTo3DSoilLayers
+
+creates 3D site families for each unique soillayer
+
+****Input****
+* closedPolyCurve
+* startDepthUniqueSoilLayers
+* nameUniqueSoilLayers
+* familyTemplateSite
+
+****Output****
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.GEFCPTTo3DSoilLayers.png]]
