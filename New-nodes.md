@@ -1,6 +1,7 @@
 ### WebrequestActions
 * GoogleMapsWMTSImport
 * GoogleEarthWMTSImport
+* SetTopoSurfaceMaterialWithImage
 
 ### Geometry
 * CreateSiteFamilyFromPolygon
@@ -13,7 +14,6 @@
 * RunCPythonFromIronPython
 
 ### GEF
-
 * GEF3DSoillayers
 * ConnectMultipleGEFFiles
 
