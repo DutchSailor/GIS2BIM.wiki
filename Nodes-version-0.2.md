@@ -20,6 +20,9 @@
 * **CreatePointFromGML**
 * **CreateDetailLinesFromPolygons**
 
+### Subsoil
+* **ImportGEFCPT
+
 ### Pointcloud
 * **DownloadLASZIP**
 * **BuildCMDLASZIP**
@@ -593,3 +596,41 @@ convert a pts-file(ascii) to dynamo points
 
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.2/images/GIStoBIM.PTStoPoints.png]]
+
+
+## ImportGEFCPT
+
+convert a GEF-file into soillayers. GEF=Geotechnical Exchange Format
+
+https://publicwiki.deltares.nl/display/STREAM/GEF-CPT 
+
+****Input****
+* file
+* soilLayer1Name
+* soilLayer1FrictionRatio
+* soilLayer2Name
+* soilLayer2FrictionRatio
+* soilLayer3Name
+* soilLayer3FrictionRatio
+* soilLayer4Name
+* soilLayer4FrictionRatio
+* columnNumberDepth
+* columnNumberPressure
+* columnNumberFrictionRatio
+
+****Output****
+* startDepthUniqueSoilLayers
+* thicknessUniqueSoilLayers
+* nameUniqueSoilLayers
+* pressureFromGEF
+* frictionRatioFromGEF
+* frictionFromGEF
+
+
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.2/images/GIStoBIM.ImportGEFCPT.png]]
+
+
+
+
+
