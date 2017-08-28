@@ -53,7 +53,7 @@ Library with multiple webadresses which can be used for WFS and WMS webrequests
 * Webrequests WMS/WFS
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.GeoservicesLibraryNetherlands.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.GeoservicesLibraryNetherlands.png]]
 
 
 ## GetLocationdataNetherlands
@@ -74,7 +74,7 @@ Gives Locationdata based on adress in the Netherlands.
 * latitude
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.GetLocationdataNetherlands.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.GetLocationdataNetherlands.png]]
 
 
 ## WebrequestWMS
@@ -90,7 +90,7 @@ imports the result(image) of a webrequest based on WMS-protocol into a view in R
 * watch image
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WebrequestWMS.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.WebrequestWMS.png]]
 
 ## DownloadBGTData
 
@@ -104,7 +104,7 @@ Create downloadlink and download BGT als GML to a certain folder
 * filelocation
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadBGTData.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.DownloadBGTData.png]]
 
 ## UnzipFile
 Unzip zip-file 
@@ -116,7 +116,7 @@ Unzip zip-file
 ****Output****
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.UnzipFile.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.UnzipFile.png]]
 
 
 ## CreateBoundingBox
@@ -133,7 +133,7 @@ Create boundingboxstring in syntax to use in webrequests.
 * boxstring
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreateBoundingBox.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.CreateBoundingBox.png]]
 
 
 ## SetSharedCoordinate
@@ -150,7 +150,7 @@ Set shared coordinate/project basepoint
 
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.SetSharedCoordinate.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.SetSharedCoordinate.png]]
 
 ## GetMortonCodeCoordinate
 
@@ -168,7 +168,7 @@ For more information check: https://en.wikipedia.org/wiki/Z-order_curve
 * Z
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.GetMortonCodeCoordinate.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.GetMortonCodeCoordinate.png]]
 
 ## CreatePointFromGML
 
@@ -184,7 +184,7 @@ Create Points from space seperated GML
 * points
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreatePointFromGML.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.CreatePointFromGML.png]]
 
 ## CreatePointsPolygonFromGMLxy
 
@@ -202,7 +202,7 @@ Create points and polygons from a xml/gml-file
 * polygons
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreatePointsPolygonFromGMLxy.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.CreatePointsPolygonFromGMLxy.png]]
 
 ## CreatePointsPolygonFromGMLxyz
 
@@ -220,7 +220,7 @@ Create points and polygons from a xml/gml-file with x,y and z value
 * polygons
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreatePointsPolygonFromGMLxyz.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.CreatePointsPolygonFromGMLxyz.png]]
 
 ## CreateDetailLinesFromPolygons
 
@@ -234,7 +234,7 @@ Create detaillines from polygons in a view
 ****Output****
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreateDetailLinesFromPolygons.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.CreateDetailLinesFromPolygons.png]]
 
 
 ## SetImageWidth
@@ -248,7 +248,7 @@ set width of imported raster image
 ****Output****
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.SetImageWidth.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.SetImageWidth.png]]
 
 ## FilterGML
 
@@ -266,7 +266,7 @@ filter GML-file based on boundingbox
 * polycurves
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.FilterGML.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.FilterGML.png]]
 
 ## KadasterPercelen
 
@@ -282,7 +282,7 @@ Place textnotes for percelen from the dutch kadaster
 ****Output****
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.Kadaster.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.Kadaster.png]]
 
 ## KadasterHouseNumbers
 
@@ -298,7 +298,7 @@ Place textnotes for housenumbers from the dutch kadaster
 ****Output****
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.Kadaster.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.Kadaster.png]]
 
 ## BGT2D
 
@@ -310,7 +310,7 @@ ntb
 ****Output****
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.BGT2D.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.BGT2D.png]]
 
 ## DownloadAHN
 
@@ -324,7 +324,7 @@ ntb
 * downloadlinkAHN3
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadAHN.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.DownloadAHN.png]]
 
 ## WebrequestWMTS
 WMTS=Web Map Tile Service
@@ -343,7 +343,7 @@ imports the result(images) of a webrequest based on WMTS-protocol into a view in
 * Layer
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WebrequestWMTS.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.WebrequestWMTS.png]]
 
 
 ## WMTSGeoservicesLibraryNetherlands
@@ -360,7 +360,7 @@ Library with webrequests of WMTS-services in the Netherlands
 * url
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSGeoservicesLibraryNetherlands.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.WMTSGeoservicesLibraryNetherlands.png]]
 
 ## WMTSLayersNetherlands
 WMTS=Web Map Tile Service
@@ -371,7 +371,7 @@ Library with layers for webrequests of WMTS-services in the Netherlands
 * layers
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSLayersNetherlands.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.WMTSLayersNetherlands.png]]
 
 
 ## WMTSScaleSetNetherlands
@@ -389,7 +389,7 @@ gives resolution, scaledenominator and number of tiles
 * NumberOfTiles
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSScaleSetNetherlands.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.WMTSScaleSetNetherlands.png]]
 
 ## WMTSZoomLevelTileRow
 
@@ -411,7 +411,7 @@ gives the tilerow and tilecolumn for the WMTS webrequest
 * DeltaY
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSZoomLevelTileRow.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.WMTSZoomLevelTileRow.png]]
 
 ## WMTSTileListFromBbox
 
@@ -431,7 +431,7 @@ gives a list with tiles
 * TileColumns
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSTileListFromBbox.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.WMTSTileListFromBbox.png]]
 
 
 ## WMTSCombineImages
@@ -450,7 +450,7 @@ combine all tiles to 1 images
 * Watch Image
 * ImagePath
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSCombineImages.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.WMTSCombineImages.png]]
 
 ## ImportImageInView
 
@@ -466,7 +466,7 @@ import image in view
 ****Output****
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.ImportImageInView.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.ImportImageInView.png]]
 
 ## WMTSRequestAndImport
 
@@ -484,7 +484,7 @@ total node with WMTS webrequest and import of image in view
 ****Output****
 * image
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.WMTSRequestAndImport.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.WMTSRequestAndImport.png]]
 
 ## GeocodingGoogleAPI
 
@@ -504,7 +504,7 @@ gets coordinate from address with google API
 * xml
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.GeocodingGoogleAPI.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.GeocodingGoogleAPI.png]]
 
 ## CreateBoundingBoxLATLONG
 
@@ -522,7 +522,7 @@ create boundingbox with from lat/long coordinate in degrees
 * North
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.CreateBoundingBoxLATLONG.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.CreateBoundingBoxLATLONG.png]]
 
 ## DownloadOSM
 
@@ -542,7 +542,7 @@ download openstreetmaps using de overpass API
 * North
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadOSM.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.DownloadOSM.png]]
 
 ## DownloadLASZIP
 
@@ -557,7 +557,7 @@ https://github.com/LASzip/LASzip
 * FilePath laszip.exe
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.DownloadLASZIP.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.DownloadLASZIP.png]]
 
 ## LASZIPCommands
 
@@ -566,7 +566,7 @@ commandline options for LASZIP
 ****Input****
 ****Output****
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.LASZIPCommands.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.LASZIPCommands.png]]
 
 ## BuildCMDLASZIP
 
@@ -579,7 +579,7 @@ create scriptfile to run laszip
 * 
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.BuildCMDLASZIP.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.BuildCMDLASZIP.png]]
 
 ## PTStoPoints
 
@@ -592,5 +592,4 @@ convert a pts-file(ascii) to dynamo points
 * 
 
 ****Example****
-[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.1/images/GIStoBIM.PTStoPoints.png]]
-
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.0.1/images/GIS2BIM.PTStoPoints.png]]
