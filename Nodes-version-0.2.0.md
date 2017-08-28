@@ -602,42 +602,6 @@ convert a pts-file(ascii) to dynamo points
 
 ## ReadGEFCPT
 
-read the content of a GEF-file an order it into unique soillayers and depths GEF=Geotechnical Exchange Format
-https://publicwiki.deltares.nl/display/STREAM/GEF-CPT 
-
-
-****Input****
-* file
-* soilLayer1aNamePressure0_3MPA
-* soilLayer1aNamePressure0_3MPA
-* soilLayer1FrictionRatio
-* soilLayer2Name
-* soilLayer2FrictionRatio
-* soilLayer3Name
-* soilLayer3FrictionRatio
-* soilLayer4Name
-* soilLayer4FrictionRatio
-* columnNumberDepth
-* columnNumberPressure
-* columnNumberFrictionRatio
-
-****Output****
-* startDepthUniqueSoilLayers
-* thicknessUniqueSoilLayers
-* nameUniqueSoilLayers
-* pressureFromGEF
-* frictionRatioFromGEF
-* frictionFromGEF
-
-
-****Example****
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.ImportGEFCPT.png]]
-
-
-GEF3DSoillayers
-
-## ReadGEFCPT
-
 convert a GEF-file into soillayers. GEF=Geotechnical Exchange Format
 
 https://publicwiki.deltares.nl/display/STREAM/GEF-CPT 
