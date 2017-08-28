@@ -597,16 +597,18 @@ convert a pts-file(ascii) to dynamo points
 ****Example****
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.2/images/GIStoBIM.PTStoPoints.png]]
 
+# ADDITIONS 0.2
 
-## ImportGEFCPT
+## ReadGEFCPT
 
-convert a GEF-file into soillayers. GEF=Geotechnical Exchange Format
-
+read the content of a GEF-file an order it into unique soillayers and depths GEF=Geotechnical Exchange Format
 https://publicwiki.deltares.nl/display/STREAM/GEF-CPT 
+
 
 ****Input****
 * file
-* soilLayer1Name
+* soilLayer1aNamePressure0_3MPA
+* soilLayer1aNamePressure0_3MPA
 * soilLayer1FrictionRatio
 * soilLayer2Name
 * soilLayer2FrictionRatio
@@ -631,6 +633,38 @@ https://publicwiki.deltares.nl/display/STREAM/GEF-CPT
 [[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.2/images/GIStoBIM.ImportGEFCPT.png]]
 
 
+GEF3DSoillayers
+
+## ImportGEFCPT
+
+convert a GEF-file into soillayers. GEF=Geotechnical Exchange Format
+
+https://publicwiki.deltares.nl/display/STREAM/GEF-CPT 
+
+****Input****
+* file
+* soilLayer1Name0_3MPA
+* soilLayer1Name3_10MPA
+* soilLayer1Name10_xMPA
+* soilLayer1FrictionRatio
+* soilLayer2Name
+* soilLayer2FrictionRatio
+* soilLayer3Name
+* soilLayer3FrictionRatio
+* soilLayer4Name
+* soilLayer4FrictionRatio
+* columnNumberDepth
+* columnNumberPressure
+* columnNumberFrictionRatio
+
+****Output****
+* startDepthUniqueSoilLayers
+* thicknessUniqueSoilLayers
+* nameUniqueSoilLayers
+* pressureFromGEF
+* frictionRatioFromGEF
+* frictionFromGEF
 
 
-
+****Example****
+[[https://github.com/DutchSailor/GIStoBIM/raw/master/nodes/0.2/images/GIStoBIM.ImportGEFCPT.png]]
