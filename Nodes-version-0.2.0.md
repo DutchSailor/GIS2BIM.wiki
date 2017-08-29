@@ -505,7 +505,7 @@ gets coordinate from address with google API
 * longitude
 * latitude
 * elevation
-* xml
+* XML
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.GeocodingGoogleAPI.png]]
@@ -598,7 +598,7 @@ convert a pts-file(ascii) to dynamo points
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.PTStoPoints.png]]
 
-# ADDITIONS 0.2
+# ADDITIONS 0.2.0
 
 ## ReadGEFCPT
 
