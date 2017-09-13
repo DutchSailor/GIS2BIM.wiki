@@ -2,4 +2,6 @@
 
 [[Nodes version 0.2]](current release)
 
+[[Nodes version 0.3]](future release)
+
 [[New nodes]]
