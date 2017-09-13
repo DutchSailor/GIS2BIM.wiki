@@ -1,5 +1,7 @@
 Changes 0.3
-*GeoservicesLibraryNetherlands is extended
+
+* GeoservicesLibraryNetherlands is extended
+* OSM3DBuilding-node created
 
 
 
@@ -651,3 +653,17 @@ creates 3D site families for each unique soillayer
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.GEFCPTTo3DSoilLayers.png]]
+
+## OSM3DBuilding
+
+Filter OSM-data and look for buildings with 'height' parameter and create 3D solid
+
+****Input****
+* OSMBuildingpoints
+* OSMBuildingKeys
+
+****Output****
+* Solids
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.OSM3DBuilding.png]]
