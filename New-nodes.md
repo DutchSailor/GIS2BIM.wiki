@@ -1,3 +1,10 @@
+To do list:
+* Remove lunchbox dependencies
+* 3DObjectCreateFamily
+* OSMPopulateBuildingData
+* 3DObjectCreateImport
+
+
 ### WebrequestActions
 * GoogleMapsWMTSImport
 * GoogleEarthWMTSImport
@@ -10,14 +17,23 @@
 ### Pointcloud
 * PointsToMesh
 
+### Open Street Maps
+* OSM2D
+* OSM3D
+
 ### Other
 * VectoriseImage
 * RunCPythonFromIronPython
+* Setsitelocation
+* Getsitelocation
+
 
 ### GEF
 * GEF2DGraph
 * ImportGEFUnderToposurface
 * ConnectMultipleGEFFiles
+* ImportXMLBRODrilling
+* ImportXMLBRO
 
 ### DutchGEO
 * BGT3D
