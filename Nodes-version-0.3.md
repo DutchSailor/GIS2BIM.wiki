@@ -1,3 +1,8 @@
+Changes 0.3
+*GeoservicesLibraryNetherlands is extended
+
+
+
 ### WebrequestActions
 * **CreateBoundingBox**
 * **GetMortonCodeCoordinate**
