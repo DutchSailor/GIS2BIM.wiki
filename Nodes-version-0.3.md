@@ -2,8 +2,11 @@ Changes 0.3
 
 * GeoservicesLibraryNetherlands is extended
 * OSM3DBuilding-node created
-
-
+* CreatePointsPolygonFromGMLxy: xml-tagname replaced to xpathstring
+* CreatePointsPolygonFromGMLxyz: xml-tagname replaced to xpathstring
+* CreatePointFromGML: xml-tagname replaced to xpathstring
+* KadasterPercelen: xml-tagname replaced to xpathstring
+* KadasterHouseNumbers: xml-tagname replaced to xpathstring
 
 ### WebrequestActions
 * **CreateBoundingBox**
@@ -187,7 +190,7 @@ Create Points from space seperated GML
 
 ****Input****
 * XML
-* Tagname
+* XPATHSTRING
 * modX
 * modY
 
@@ -203,7 +206,7 @@ Create points and polygons from a xml/gml-file
 
 ****Input****
 * xml
-* xmltagname
+* XPATHSTRING
 * deltaX
 * deltaY
 * connectpolygon
@@ -221,7 +224,7 @@ Create points and polygons from a xml/gml-file with x,y and z value
 
 ****Input****
 * xml
-* xmltagname
+* XPATHSTRING
 * deltaX
 * deltaY
 * connectpolygon
