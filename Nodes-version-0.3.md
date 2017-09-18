@@ -1,15 +1,27 @@
 Changes 0.3
 
+**New nodes:**
+* OSM3DBuilding
+* GetSharedCoordinate
+
+**Changes to nodes:**
 * GeoservicesLibraryNetherlands is extended
-* OSM3DBuilding-node created
 * CreatePointsPolygonFromGMLxy: xml-tagname replaced to xpathstring
 * CreatePointsPolygonFromGMLxyz: xml-tagname replaced to xpathstring
 * CreatePointFromGML: xml-tagname replaced to xpathstring
 * KadasterPercelen: xml-tagname replaced to xpathstring
 * KadasterHouseNumbers: xml-tagname replaced to xpathstring
-* Exampleworkspaces combined with data-shapes
-** SetLocationData
 
+**Other**
+* Exampleworkspaces combined with data-shapes and dyno
+
+* **SetLocationData**
+* **KadasterBAG**
+* **BGT**
+* **Arealphoto 2016**
+* **Ruimtelijke plannen**
+
+*No depencies anymore on Lunchbox
 
 ### WebrequestActions
 * **CreateBoundingBox**
@@ -45,6 +57,7 @@ Changes 0.3
 
 ### Coordinates
 * **SetSharedCoordinate**
+* **GetSharedCoordinate**
 
 ### DutchGeo
 * **GeoservicesLibraryNetherlands**
