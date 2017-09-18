@@ -687,4 +687,4 @@ Filter OSM-data and look for buildings with 'height' parameter and create 3D sol
 * Solids
 
 ****Example****
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.3/images/GIS2BIM.OSM3DBuilding.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.OSM3DBuilding.png]]
