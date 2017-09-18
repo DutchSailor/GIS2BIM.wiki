@@ -1,4 +1,4 @@
-Changes 0.3
+## Changes 0.3
 
 **New nodes:**
 * OSM3DBuilding
@@ -14,14 +14,15 @@ Changes 0.3
 
 **Other**
 * Exampleworkspaces combined with data-shapes and dyno
-
 * **SetLocationData**
 * **KadasterBAG**
 * **BGT**
 * **Arealphoto 2016**
 * **Ruimtelijke plannen**
-
 *No depencies anymore on Lunchbox
+
+
+## All nodes
 
 ### WebrequestActions
 * **CreateBoundingBox**
