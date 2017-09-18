@@ -7,6 +7,9 @@ Changes 0.3
 * CreatePointFromGML: xml-tagname replaced to xpathstring
 * KadasterPercelen: xml-tagname replaced to xpathstring
 * KadasterHouseNumbers: xml-tagname replaced to xpathstring
+* Exampleworkspaces combined with data-shapes
+** SetLocationData
+
 
 ### WebrequestActions
 * **CreateBoundingBox**
