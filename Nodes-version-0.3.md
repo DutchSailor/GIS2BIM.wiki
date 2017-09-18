@@ -11,15 +11,16 @@
 * CreatePointFromGML: xml-tagname replaced to xpathstring
 * KadasterPercelen: xml-tagname replaced to xpathstring
 * KadasterHouseNumbers: xml-tagname replaced to xpathstring
+* DownloadAHN
 
 **Other**
 * Exampleworkspaces combined with data-shapes and dyno
-* **SetLocationData**
-* **KadasterBAG**
-* **BGT**
-* **Arealphoto 2016**
-* **Ruimtelijke plannen**
-*No depencies anymore on Lunchbox
+* SetLocationData
+* KadasterBAG
+* BGT
+* Arealphoto 2016
+* Ruimtelijke plannen
+* No depencies anymore on Lunchbox
 
 
 ## All nodes
