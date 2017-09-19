@@ -1,5 +1,4 @@
 To do list:
-* Remove lunchbox dependencies
 * 3DObjectCreateFamily
 * OSMPopulateBuildingData
 * 3DObjectCreateImport
