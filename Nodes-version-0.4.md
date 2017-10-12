@@ -3,10 +3,13 @@
 **New nodes:**
 *TransformCRS_epsg
 *GeoservicesLibraryHawai
+*ArcGIS_REST_API
+*JSONtoPolygons
 
 **Changes to nodes:**
 *GetMortonCodeCoordinate can handle lists of X and Y-coordinates
-*CreateBoundingbox has a second output for the RESTAPI of ArcGIS-servers
+*CreateBoundingbox has extra outputs
+
 
 **Other**
 
