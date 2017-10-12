@@ -680,3 +680,23 @@ Filter OSM-data and look for buildings with 'height' parameter and create 3D sol
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.OSM3DBuilding.png]]
+
+
+## TransformCRS_epsg
+Uses the ESRI webserver to convert coordinates between coördinatesystems.
+
+****Input****
+* X
+* Y
+* 
+
+****Output****
+* Solids
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.TransformCRS_epsg.png]]
+
+* GeoservicesLibraryHawai
+* ArcGIS_REST_API
+* JSONtoPolygons
+
