@@ -1,14 +1,14 @@
 ## Changes 0.4
 
 **New nodes:**
-*TransformCRS_epsg
-*GeoservicesLibraryHawai
-*ArcGIS_REST_API
-*JSONtoPolygons
+* TransformCRS_epsg
+* GeoservicesLibraryHawai
+* ArcGIS_REST_API
+* JSONtoPolygons
 
 **Changes to nodes:**
-*GetMortonCodeCoordinate can handle lists of X and Y-coordinates
-*CreateBoundingbox has extra outputs
+* GetMortonCodeCoordinate can handle lists of X and Y-coordinates
+* CreateBoundingbox has extra outputs
 
 
 **Other**
