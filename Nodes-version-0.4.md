@@ -1,10 +1,12 @@
 ## Changes 0.4
 
 **New nodes:**
+*TransformCRS_epsg
+*GeoservicesLibraryHawai
 
 **Changes to nodes:**
 *GetMortonCodeCoordinate can handle lists of X and Y-coordinates
-*
+*CreateBoundingbox has a second output for the RESTAPI of ArcGIS-servers
 
 **Other**
 
