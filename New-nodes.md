@@ -8,7 +8,6 @@ To do list:
 * GoogleMapsWMTSImport
 * GoogleEarthWMTSImport
 * SetTopoSurfaceMaterialWithImage
-* ArcGIS_RestAPI
 
 ### Geometry
 * CreateSiteFamilyFromPolygon
