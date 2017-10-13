@@ -3,17 +3,17 @@
 **New nodes:**
 * TransformCRS_epsg
 * GeoservicesLibraryHawai
+* GeoservicesLibrarySouthAfrica
 * ArcGIS_REST_API
-* JSONtoPolygons
+* ArcGISJSONtoPolygons
+* CoordinateReferenceSystemsLibrary(CRS)
 
 **Changes to nodes:**
 * GetMortonCodeCoordinate can handle lists of X and Y-coordinates
 * CreateBoundingbox has extra outputs
 
-
 **Other**
-
-
+* Extra example dynamo workspaces
 
 ## All nodes
 
@@ -686,17 +686,78 @@ Filter OSM-data and look for buildings with 'height' parameter and create 3D sol
 Uses the ESRI webserver to convert coordinates between coördinatesystems.
 
 ****Input****
-* X
-* Y
-* 
+* SourceCRS
+* TargetCRS
+* XCoordinate
+* YCoordinate
 
 ****Output****
-* Solids
+* Xtransformed
+* Ytransformed
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.TransformCRS_epsg.png]]
 
-* GeoservicesLibraryHawai
-* ArcGIS_REST_API
-* JSONtoPolygons
+## HawaiGeoservicesLibrary
 
+Geoservices in Hawai
+
+****Input****
+
+****Output****
+* Link
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.HawaiGeoservicesLibrary.png]]
+
+## SouthAfricaGeoservicesLibrary
+
+Geoservices in SouthAfrica
+
+****Input****
+
+****Output****
+* Link
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SouthAfricaGeoservicesLibrary.png]]
+
+## ArcGIS_REST_API_QUERY
+
+ArcGIS query to webservers using the REST api. For documentation see: http://help.arcgis.com/en/arcgisserver/10.0/apis/rest/gettingstarted.html 
+
+****Input****
+
+****Output****
+* Link
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.ArcGIS_REST_API_QUERY.png]]
+
+## ArcGISJSONtoPolygons
+
+Convert a JSON-file from a ARCGIS-server to points and polygons. And transforms the coordinates to the Revit project basepoint.
+
+****Input****
+* JSONConvertedToLists
+* X
+* Y
+
+****Output****
+* Points
+* Polycurves
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.ArcGISJSONtoPolygons.png]]
+
+## CoordinateReferenceSystemsLibrary(CRS)
+
+Library of CRS-systems
+
+****Input****
+
+****Output****
+* EPSG-number
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.CoordinateReferenceSystemsLibrary(CRS).png]]
