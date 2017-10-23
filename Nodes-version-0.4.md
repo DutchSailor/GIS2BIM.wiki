@@ -12,6 +12,7 @@
 **Changes to nodes:**
 * GetMortonCodeCoordinate can handle lists of X and Y-coordinates
 * CreateBoundingbox has extra outputs
+* WebRequestWMS and import image in view are splitted up
 
 **Other**
 * Extra example dynamo workspaces
