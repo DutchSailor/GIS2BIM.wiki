@@ -2,6 +2,7 @@
 
 **New nodes:**
 * TransformCRS_epsg
+* SearchCRS
 * GeoservicesLibraryHawai
 * GeoservicesLibrarySouthAfrica
 * ArcGIS_REST_API
