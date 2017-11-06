@@ -1,4 +1,8 @@
 To do list:
+
+* Setsitelocation
+* Get
+
 * 3DObjectCreateFamily
 * OSMPopulateBuildingData
 * 3DObjectCreateImport
@@ -22,8 +26,6 @@ To do list:
 ### Other
 * VectoriseImage
 * RunCPythonFromIronPython
-* Setsitelocation
-* Getsitelocation
 
 
 ### GEF
