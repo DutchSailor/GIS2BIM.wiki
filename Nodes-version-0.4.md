@@ -4,9 +4,9 @@
 * **TransformCRS_epsg**
 * **SearchCRS**
 * **GeoservicesLibraryHawai**
-* GeoservicesLibrarySouthAfrica
+* **GeoservicesLibrarySouthAfrica**
 * **ArcGIS_REST_API**
-* ArcGISJSONtoPolygons
+* **ArcGISJSONtoPolygons**
 * WebRequestWMS2
 
 **Changes to nodes:**
