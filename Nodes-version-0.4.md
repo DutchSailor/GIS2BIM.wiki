@@ -1,18 +1,17 @@
 ## Changes 0.4
 
 **New nodes:**
-* TransformCRS_epsg
-* SearchCRS
-* GeoservicesLibraryHawai
+* **TransformCRS_epsg**
+* **SearchCRS**
+* **GeoservicesLibraryHawai**
 * GeoservicesLibrarySouthAfrica
-* ArcGIS_REST_API
+* **ArcGIS_REST_API**
 * ArcGISJSONtoPolygons
-* CoordinateReferenceSystemsLibrary(CRS)
+* WebRequestWMS2
 
 **Changes to nodes:**
 * GetMortonCodeCoordinate can handle lists of X and Y-coordinates
 * CreateBoundingbox has extra outputs
-* WebRequestWMS and import image in view are splitted up
 
 **Other**
 * Extra example dynamo workspaces
@@ -752,14 +751,17 @@ Convert a JSON-file from a ARCGIS-server to points and polygons. And transforms 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.ArcGISJSONtoPolygons.png]]
 
-## CoordinateReferenceSystemsLibrary(CRS)
+## SearchCRS
 
-Library of CRS-systems
+Search for a Coordinate Reference System
 
 ****Input****
+* EPSG-code
 
 ****Output****
-* EPSG-number
+* Name CRS
+* URL CRS
+* All CRS-systems
 
 ****Example****
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.CoordinateReferenceSystemsLibrary(CRS).png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SearchCRS.png]]
