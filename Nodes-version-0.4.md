@@ -11,7 +11,9 @@
 
 **Changes to nodes:**
 * GetMortonCodeCoordinate can handle lists of X and Y-coordinates
-* CreateBoundingbox has extra outputs
+* CreateBoundingbox has extra outputs for boundingbox for ArcGIS webrequests.
+* Solved bugs in the LASZIPCommands.
+* Solved bug in KadasterPercelen.
 
 **Other**
 * Extra example dynamo workspaces
