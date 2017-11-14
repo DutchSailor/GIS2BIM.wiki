@@ -18,6 +18,7 @@
 * Solved bug in DownloadAHN-node
 * Solved bug in KadasterPercelen with XML-node/Xpathstring
 * Solved bug in LASZIPCommands
+* Solved bug in KadasterBAG example worksheet
 
 **Other**
 * Extra example dynamo workspaces
