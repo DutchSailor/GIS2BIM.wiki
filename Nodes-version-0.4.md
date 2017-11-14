@@ -3,18 +3,22 @@
 **New nodes:**
 * **TransformCRS_epsg**
 * **SearchCRS**
-* **GeoservicesLibraryHawai**
-* **GeoservicesLibrarySouthAfrica**
+* **HawaiGeoservicesLibrary**
+* **SouthAfricaGeoservicesLibrary**
 * **ArcGIS_REST_API_QUERY**
 * **ArcGISJSONtoPolygons**
 * **SuggestLocationdata
+
 * WebRequestWMS2
 
 **Changes to nodes:**
-* GetMortonCodeCoordinate can handle lists of X and Y-coordinates
+
 * CreateBoundingbox has extra outputs for boundingbox for ArcGIS webrequests.
 * Solved bugs in the LASZIPCommands.
 * Solved bug in KadasterPercelen.
+* Solved bug in DownloadAHN-node
+* Solved bug in KadasterPercelen with XML-node/Xpathstring
+* Solved bug in LASZIPCommands
 
 **Other**
 * Extra example dynamo workspaces
