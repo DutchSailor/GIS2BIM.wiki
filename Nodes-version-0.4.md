@@ -5,8 +5,9 @@
 * **SearchCRS**
 * **GeoservicesLibraryHawai**
 * **GeoservicesLibrarySouthAfrica**
-* **ArcGIS_REST_API**
+* **ArcGIS_REST_API_QUERY**
 * **ArcGISJSONtoPolygons**
+* **SuggestLocationdata
 * WebRequestWMS2
 
 **Changes to nodes:**
@@ -767,3 +768,23 @@ Search for a Coordinate Reference System
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SearchCRS.png]]
+
+
+## SuggestLocationdata
+
+Suggests the adress in the Netherlands that best matches the given search terms.
+https://github.com/PDOK/locatieserver/wiki/API-Locatieserver
+
+****Input****
+* search terms
+
+****Output****
+* plaatsnaam
+* postcode
+* straatnaam
+* huisnummer
+* adres
+* score
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SuggestLocationdata.png]]
