@@ -8,8 +8,7 @@
 * **ArcGIS_REST_API_QUERY**
 * **ArcGISJSONtoPolygons**
 * **SuggestLocationdata**
-
-* WebRequestWMS2
+* **WebRequestWMS2**
 
 **Changes to nodes:**
 
