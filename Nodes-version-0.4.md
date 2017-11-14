@@ -7,7 +7,7 @@
 * **SouthAfricaGeoservicesLibrary**
 * **ArcGIS_REST_API_QUERY**
 * **ArcGISJSONtoPolygons**
-* **SuggestLocationdata
+* **SuggestLocationdata**
 
 * WebRequestWMS2
 
