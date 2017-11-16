@@ -6,4 +6,6 @@
 
 [[Nodes version 0.4]](Current Release)
 
+[[Nodes version 0.5]]
+
 [[New nodes]]
