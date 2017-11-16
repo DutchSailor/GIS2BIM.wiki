@@ -786,3 +786,17 @@ https://github.com/PDOK/locatieserver/wiki/API-Locatieserver
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SuggestLocationdata.png]]
+
+## OpenBrowser
+
+Opens the browser
+
+****Input****
+* toggle
+* url
+
+****Output****
+* url
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.OpenBrowser.png]]
