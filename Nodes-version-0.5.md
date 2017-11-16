@@ -710,7 +710,7 @@ Uses the ESRI webserver to convert coordinates between coördinatesystems.
 
 ## HawaiGeoservicesLibrary
 
-Geoservices in Hawai
+Geoservices in Hawai. 
 
 ****Input****
 
@@ -808,3 +808,17 @@ Opens the browser
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.OpenBrowser.png]]
+
+
+## SpainGeoservicesLibrary
+
+Geoservices in Spain. 
+
+****Input****
+Boundingbox
+
+****Output****
+* Link
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SpainGeoservicesLibrary.png]]
