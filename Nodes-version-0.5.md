@@ -3,6 +3,9 @@
 **New nodes:**
 * **OpenBrowser**
 
+**Changes to nodes:**
+*CreatePointsPolygonsFromGML has option 'UnitsConversionFactor'. Factor is applied after transformation, so bigger coordinates can be handled. 
+
 **Other**
 
 ## All nodes
