@@ -2,6 +2,7 @@
 
 **New nodes:**
 * **OpenBrowser**
+* **SpainGeoservicesLibrary**
 
 **Changes to nodes:**
 
@@ -53,7 +54,6 @@
 * **TransformCRS_epsg**
 
 ### DutchGeo
-* **GeoservicesLibraryNetherlands**
 * **WMTSScaleSetNetherlands**
 * **WMTSGeoservicesLibraryNetherlands**
 * **WMTSLayersNetherlands**
@@ -68,8 +68,12 @@
 
 ### Geoservices
 #### Europe
+* **SpainGeoservicesLibrary**
+* **GeoservicesLibraryNetherlands**
+
 #### North America
 * **HawaiGeoservicesLibrary**
+
 #### Africa
 * **SouthAfricaGeoservicesLibrary**
 
