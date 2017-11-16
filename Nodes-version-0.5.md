@@ -2,6 +2,7 @@
 
 **New nodes:**
 * **OpenBrowser**
+* **BelgiumGeoservicesLibrary**
 * **SpainGeoservicesLibrary**
 
 **Changes to nodes:**
@@ -68,6 +69,7 @@
 
 ### Geoservices
 #### Europe
+* **BelgiumGeoservicesLibrary**
 * **SpainGeoservicesLibrary**
 * **GeoservicesLibraryNetherlands**
 
@@ -822,3 +824,19 @@ Boundingbox
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SpainGeoservicesLibrary.png]]
+
+
+
+## Belgium GeoservicesLibrary
+
+Geoservices in Belgium. 
+
+****Input****
+Boundingbox
+
+****Output****
+* Link
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.BelgiumGeoservicesLibrary.png]]
+
