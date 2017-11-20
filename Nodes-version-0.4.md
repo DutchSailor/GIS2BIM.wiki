@@ -7,8 +7,8 @@
 * **SouthAfricaGeoservicesLibrary**
 * **ArcGIS_REST_API_QUERY**
 * **ArcGISJSONtoPolygons**
-* **SuggestLocationdata**(ekko)
-* **WebRequestWMS2**(ekko)
+* **SuggestLocationdata**(Thanks to Ekko)
+* **WebRequestWMS2**(Thanks to Ekko)
 
 **Changes to nodes:**
 
