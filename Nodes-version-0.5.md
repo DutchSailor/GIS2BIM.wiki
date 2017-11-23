@@ -4,7 +4,8 @@
 * **OpenBrowser**
 * **BelgiumGeoservicesLibrary**
 * **SpainGeoservicesLibrary**
-
+* **GetRevitSiteLocation**
+* SetRevitSiteLocation
 **Changes to nodes:**
 
 * **CreatePointsPolygonsFromGML**, CreatePointFromGML has option 'UnitsConversionFactor'. Factor is applied after transformation, so bigger coordinates can be handled. 
@@ -826,8 +827,6 @@ Boundingbox
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SpainGeoservicesLibrary.png]]
 
-
-
 ## Belgium GeoservicesLibrary
 
 Geoservices in Belgium. 
@@ -841,3 +840,19 @@ Boundingbox
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.BelgiumGeoservicesLibrary.png]]
 
+
+## GetRevitSiteLocation
+
+Gets the properties of the current Site Location of the active Revit Project.
+
+****Input****
+Toggle
+
+****Output****
+* Name
+* Lon
+* Lat
+* Location
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GetRevitSiteLocation.png]]
