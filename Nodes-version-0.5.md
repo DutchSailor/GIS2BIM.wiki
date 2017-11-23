@@ -8,7 +8,7 @@
 **Changes to nodes:**
 
 * **CreatePointsPolygonsFromGML**, CreatePointFromGML has option 'UnitsConversionFactor'. Factor is applied after transformation, so bigger coordinates can be handled. 
-* **WebrequestWMS2 doesn't need a temporarypath anymore to save the image.
+* **WebrequestWMS2 doesn't need a temporarypath anymore to save the image.**
 
 **Other**
 
