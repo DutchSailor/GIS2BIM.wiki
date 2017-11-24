@@ -11,6 +11,7 @@
 
 * **CreatePointsPolygonsFromGML**, CreatePointFromGML has option 'UnitsConversionFactor'. Factor is applied after transformation, so bigger coordinates can be handled. 
 * **WebrequestWMS2 doesn't need a temporarypath anymore to save the image.**
+* **GetLocationdataNetherlands has now a 'gemeentecode kadaster' parameter.**
 
 **Other**
 
@@ -857,3 +858,22 @@ Toggle
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GetRevitSiteLocation.png]]
+
+
+## SetRevitSiteLocation
+
+Sets the properties of the current Site Location of the active Revit Project
+
+****Input****
+Toggle
+
+****Output****
+* Name
+* Lon
+* Lat
+* Location
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GetRevitSiteLocation.png]]
+
+
