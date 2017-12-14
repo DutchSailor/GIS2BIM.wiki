@@ -6,6 +6,9 @@
 * **SpainGeoservicesLibrary**
 * **GetRevitSiteLocation**
 * **SetRevitSiteLocation**
+* **GoogleStaticMapsAPI**
+* TMSTileNumbers
+* TMSServices
 
 **Changes to nodes:**
 
@@ -880,3 +883,21 @@ Toggle
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GetRevitSiteLocation.png]]
 
 
+## GoogleStaticMapsAPI
+
+Use the Google Static Maps API to download map or aerialphoto
+
+****Input****
+Latitude
+Longitude
+GoogleAPIKey
+Zoomlevel
+
+****Output****
+* Google Satellite
+* Google Terrain
+* Google Hybrid
+* Google Roadmap
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GoogleStaticMapsAPI.png]]
