@@ -1,8 +1,6 @@
 To do list:
 
-* Setsitelocation
-* Get
-
+* Windgebied Netherldandsd 
 * 3DObjectCreateFamily
 * OSMPopulateBuildingData
 * 3DObjectCreateImport
