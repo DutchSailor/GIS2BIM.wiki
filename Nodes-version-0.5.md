@@ -15,7 +15,7 @@
 * **CreatePointsPolygonsFromGML**, CreatePointFromGML has option 'UnitsConversionFactor'. Factor is applied after transformation, so bigger coordinates can be handled. 
 
 * **WebrequestWMS2 doesn't need a temporarypath anymore to save the image.**
-* **GetLocationdataNetherlands has now a 'gemeentecode kadaster' parameter.**
+* **GetLocationdataNetherlands has now extra outputs: 'gemeentecode kadaster', 'provincie', 'windgebied'**
 * **GetSharedCoordinate is expanded with scale, Elevation and Angle to True North**
 * **SetSharedCoordinate is expanded with scale, angle to true north.**
 
