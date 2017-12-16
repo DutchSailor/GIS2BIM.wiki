@@ -9,7 +9,7 @@
 * **GoogleStaticMapsAPI**
 * **TMSTileNumberFromCoordinate**
 * **TMSBoundingboxFromTileNumber**
-* TMSServices
+* TMSWebServices
 * TMSCombineImages
 
 **Changes to nodes:**
@@ -940,4 +940,17 @@ Calculate Lat/Lon boundaries from a TileNumber in TMS(Tile Map Service)
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.TMSBoundingboxFromTileNumber.png]]
 
+## TMSWebServices
 
+Calculate Lat/Lon boundaries from a TileNumber in TMS(Tile Map Service)
+
+****Input****
+*TileX
+*TileY
+*Zoomlevel
+
+****Output****
+* URL
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.TMSWebServices.png]]
