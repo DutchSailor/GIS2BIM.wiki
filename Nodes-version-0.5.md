@@ -7,8 +7,10 @@
 * **GetRevitSiteLocation**
 * **SetRevitSiteLocation**
 * **GoogleStaticMapsAPI**
-* TMSTileNumbers
+* **TMSTileNumberFromCoordinate**
+* **BoundingboxFromTileNumber**
 * TMSServices
+* TMSCombineImages
 
 **Changes to nodes:**
 
@@ -901,3 +903,26 @@ Zoomlevel
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GoogleStaticMapsAPI.png]]
+
+## TMSTileNumberFromCoordinate
+
+Calculate TMS(Tile Map Service) Number from a lat/lon coördinate
+
+****Input****
+Latitude
+Longitude
+Zoomlevel
+
+****Output****
+* strTileX
+* strTileY
+* dblTileX
+* dblTileY
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.TMSTileNumberFromCoordinate.png]]
+
+
+
+* **TMSTileNumberFromCoordinate**
+* **BoundingboxFromTileNumber**
