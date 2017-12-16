@@ -8,7 +8,7 @@
 * **SetRevitSiteLocation**
 * **GoogleStaticMapsAPI**
 * **TMSTileNumberFromCoordinate**
-* **BoundingboxFromTileNumber**
+* **TMSBoundingboxFromTileNumber**
 * TMSServices
 * TMSCombineImages
 
@@ -922,7 +922,22 @@ Zoomlevel
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.TMSTileNumberFromCoordinate.png]]
 
+## TMSBoundingboxFromTileNumber
+
+Calculate Lat/Lon boundaries from a TileNumber in TMS(Tile Map Service)
+
+****Input****
+*TileX
+*TileY
+*Zoomlevel
+
+****Output****
+* West
+* East
+* North
+* South
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.TMSBoundingboxFromTileNumber.png]]
 
 
-* **TMSTileNumberFromCoordinate**
-* **BoundingboxFromTileNumber**
