@@ -11,6 +11,8 @@
 * **TMSBoundingboxFromTileNumber**
 * TMSWebServices
 * TMSCombineImages
+* **SystemDrawingBitmapToJPG**
+
 
 **Changes to nodes:**
 
@@ -20,6 +22,7 @@
 * **GetLocationdataNetherlands has now a 'gemeentecode kadaster' parameter.**
 * **GetSharedCoordinate is expanded with scale, Elevation and Angle to True North**
 * **SetSharedCoordinate is expanded with scale, angle to true north.**
+* **Some debugging with ImportImageInView
 
 **Other**
 
@@ -954,3 +957,19 @@ Calculate Lat/Lon boundaries from a TileNumber in TMS(Tile Map Service)
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.TMSWebServices.png]]
+
+
+
+## SystemDrawingBitmapToJPG
+
+Save an System.Drawing.Bitmap object as a jpg-file
+
+****Input****
+*System.Drawing.Bitmap
+*FileName
+
+****Output****
+* FileName
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SystemDrawingBitmapToJPG.png]]
