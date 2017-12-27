@@ -1,14 +1,10 @@
 To do list:
 
-* Windgebied Netherldandsd 
 * 3DObjectCreateFamily
 * OSMPopulateBuildingData
 * 3DObjectCreateImport
 
-
 ### WebrequestActions
-* GoogleMapsWMTSImport
-* GoogleEarthWMTSImport
 * SetTopoSurfaceMaterialWithImage
 
 ### Geometry
@@ -24,7 +20,6 @@ To do list:
 ### Other
 * VectoriseImage
 * RunCPythonFromIronPython
-
 
 ### GEF
 * GEF2DGraph
