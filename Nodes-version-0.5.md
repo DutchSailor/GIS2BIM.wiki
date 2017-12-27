@@ -12,7 +12,7 @@
 * TMSWebServices
 * TMSCombineImages
 * **SystemDrawingBitmapToJPG**
-
+* DistanceBetweenCoordinatesWGS84
 
 **Changes to nodes:**
 
@@ -959,7 +959,6 @@ Calculate Lat/Lon boundaries from a TileNumber in TMS(Tile Map Service)
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.TMSWebServices.png]]
 
 
-
 ## SystemDrawingBitmapToJPG
 
 Save an System.Drawing.Bitmap object as a jpg-file
@@ -973,3 +972,19 @@ Save an System.Drawing.Bitmap object as a jpg-file
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SystemDrawingBitmapToJPG.png]]
+
+## DistanceBetweenCoordinatesWGS84
+
+Calculate the distance between 2 lat/lon coördinates in meters
+
+****Input****
+*lat1
+*lon1
+*lat2
+*lon2
+
+****Output****
+* Distance
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.DistanceBetweenCoordinatesWGS84.png]]
