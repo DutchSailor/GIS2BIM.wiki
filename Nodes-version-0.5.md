@@ -23,6 +23,7 @@
 * **GetSharedCoordinate is expanded with scale, Elevation and Angle to True North**
 * **SetSharedCoordinate is expanded with scale, angle to true north.**
 * **Some debugging with ImportImageInView
+* **'Width' in CreateBoundingboxLATLONG is now correct. It was 50% of the 'Width'.
 
 **Other**
 
