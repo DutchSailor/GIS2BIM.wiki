@@ -12,7 +12,7 @@
 * TMSWebServices
 * TMSCombineImages
 * **SystemDrawingBitmapToJPG**
-* DistanceBetweenCoordinatesWGS84
+* **DistanceBetweenCoordinatesWGS84**
 
 **Changes to nodes:**
 
@@ -24,6 +24,7 @@
 * **SetSharedCoordinate is expanded with scale, angle to true north.**
 * **Some debugging with ImportImageInView
 * **'Width' in CreateBoundingboxLATLONG is now correct. It was 50% of the 'Width'.
+* **Some debugging in CreateBoundingbox
 
 **Other**
 
