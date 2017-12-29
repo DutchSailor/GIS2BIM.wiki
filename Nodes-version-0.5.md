@@ -13,6 +13,7 @@
 * **TMS_WMTS_WebrequestAndCombineImages**
 * **SystemDrawingBitmapToJPG**
 * **DistanceBetweenCoordinatesWGS84**
+* **DoubleToString**
 
 **Changes to nodes:**
 
@@ -1009,3 +1010,15 @@ Webrequest for list of WMTS or TMS/Google webrequests for tiles. Combines them t
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.TMS_WMTS_WebrequestAndCombineImages.png]]
 
+## DoubleToString
+
+Converts a double to a string
+
+****Input****
+*CoordinateDouble
+
+****Output****
+*CoordinateString
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.DoubleToString.png]]
