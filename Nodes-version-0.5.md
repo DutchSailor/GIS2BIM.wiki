@@ -1007,5 +1007,5 @@ Webrequest for list of WMTS or TMS/Google webrequests for tiles. Combines them t
 * TileImages
 
 ****Example****
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.DistanceBetweenCoordinatesWGS84.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.TMS_WMTS_WebrequestAndCombineImages.png]]
 
