@@ -10,7 +10,7 @@
 * **TMSTileNumberFromCoordinate**
 * **TMSBoundingboxFromTileNumber**
 * TMSWebServices
-* TMSCombineImages
+* TMS_WMTS_WebrequestAndCombineImages
 * **SystemDrawingBitmapToJPG**
 * **DistanceBetweenCoordinatesWGS84**
 
@@ -990,3 +990,20 @@ Calculate the distance between 2 lat/lon coördinates in meters
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.DistanceBetweenCoordinatesWGS84.png]]
+
+## TMS_WMTS_WebrequestAndCombineImages
+
+Webrequest for list of tiles. Combines them to 1 image.
+
+****Input****
+*lat1
+*lon1
+*lat2
+*lon2
+
+****Output****
+* Distance
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.DistanceBetweenCoordinatesWGS84.png]]
+
