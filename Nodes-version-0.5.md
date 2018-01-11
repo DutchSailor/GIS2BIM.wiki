@@ -9,11 +9,12 @@
 * **GoogleStaticMapsAPI**
 * **TMSTileNumberFromCoordinate**
 * **TMSBoundingboxFromTileNumber**
-* TMSWebServices
+* **TMSWebServices**
 * **TMS_WMTS_WebrequestAndCombineImages**
 * **SystemDrawingBitmapToJPG**
 * **DistanceBetweenCoordinatesWGS84**
 * **DoubleToString**
+* **TMSGetTileNumbersFromBboxLATLON**
 
 **Changes to nodes:**
 
@@ -1023,3 +1024,48 @@ Converts a double to a string
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.DoubleToString.png]]
+
+
+## TMSWebServices
+
+Library with TMS Webservices
+
+****Input****
+*TileX
+*TileY
+*Zoomlevel
+
+****Output****
+*URL
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.TMSWebServices.png]]
+
+
+## TMSGetTileNumbersFromBboxLATLON
+
+Get the Tilenumbers in X and Y in the TMS Webprotocol based on a given Boundingbox in LAT/LON
+
+****Input****
+*West
+*East
+*North
+*South
+*Zoomlevel
+*BoundingboxWidth
+
+****Output****
+*TileX
+*TileY
+*WidthM
+*DeltaXinMM
+*DeltaYinMM
+
+
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.TMSGetTileNumbersFromBboxLATLON.png]]
+
+
+
+
