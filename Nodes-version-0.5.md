@@ -28,77 +28,11 @@
 * 'Width' in CreateBoundingboxLATLONG is now correct. It was 50% of the 'Width'.
 * Some debugging in CreateBoundingbox.
 * CreateBoundingboxLATLONG has higher precision.
+* Grouping of Nodes is changed.
+
+
 
 **Other**
-
-## All nodes
-
-### WebrequestActions
-* **CreateBoundingBox**
-* **GetMortonCodeCoordinate**
-* **WebrequestWMS**
-* **WebRequestWMS2**
-* **WMTSCombineImages**
-* **WebrequestWMTS**
-* **ImportImageInView**
-* **WMTSZoomLevelTileRow**
-* **WMTSTileListFromBbox**
-* **SetImageWidth**
-* **UnzipFile**
-* **GeocodingGoogleAPI**
-* **CreateBoundingBoxLATLong**
-* **DownloadOSM**
-* **ArcGIS_REST_API_QUERY**
-
-### Geometry
-* **CreatePointsPolygonFromGMLxy**
-* **CreatePointsPolygonFromGMLxyz**
-* **FilterGML**
-* **CreatePointFromGML**
-* **CreateDetailLinesFromPolygons**
-* **ArcGISJSONtoPolygons**
-
-### Subsoil
-* **ReadGEFCPT**
-* **GEFCPTTo3DSoilLayers**
-
-### Pointcloud
-* **DownloadLASZIP**
-* **BuildCMDLASZIP**
-* **LASZIPCommands**
-* **PTStoPoints**
-
-### Coordinates
-* **SetSharedCoordinate**
-* **GetSharedCoordinate**
-* **SearchCRS**
-* **TransformCRS_epsg**
-
-### DutchGeo
-* **WMTSScaleSetNetherlands**
-* **WMTSGeoservicesLibraryNetherlands**
-* **WMTSLayersNetherlands**
-* **WMTSRequestAndImport**
-* **GetLocationdataNetherlands**
-* **DownloadBGTdata**
-* **KadasterPercelen**
-* **KadasterHouseNumbers**
-* **BGT2D**
-* **DownloadAHN**
-* **SuggestLocationdata**
-
-### Geoservices
-#### Europe
-* **BelgiumGeoservicesLibrary**
-* **SpainGeoservicesLibrary**
-* **GeoservicesLibraryNetherlands**
-
-#### North America
-* **HawaiGeoservicesLibrary**
-
-#### Africa
-* **SouthAfricaGeoservicesLibrary**
-
 ## GeoservicesLibraryNetherlands
 Library with multiple webadresses which can be used for WFS and WMS webrequests
 
