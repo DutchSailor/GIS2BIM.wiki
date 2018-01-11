@@ -26,6 +26,7 @@
 * Some debugging with ImportImageInView.
 * 'Width' in CreateBoundingboxLATLONG is now correct. It was 50% of the 'Width'.
 * Some debugging in CreateBoundingbox.
+* CreateBoundingboxLATLONG has higher precision.
 
 **Other**
 
