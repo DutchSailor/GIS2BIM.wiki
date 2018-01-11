@@ -824,7 +824,7 @@ Toggle
 * Location
 
 ****Example****
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GetRevitSiteLocation.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SetRevitSiteLocation.png]]
 
 
 ## GoogleStaticMapsAPI
