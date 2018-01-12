@@ -1,11 +1,11 @@
 ## Changes 0.5
 
 **New nodes:**
-* **OpenBrowser**
+* **OpenBrowser**(Thanks to Ekko Nap)
 * **BelgiumGeoservicesLibrary**
 * **SpainGeoservicesLibrary**
-* **GetRevitSiteLocation**
-* **SetRevitSiteLocation**
+* **GetRevitSiteLocation**(Thanks to Ekko Nap)
+* **SetRevitSiteLocation**(Thanks to Ekko Nap)
 * **GoogleStaticMapsAPI**
 * **TMSTileNumberFromCoordinate**
 * **TMSBoundingboxFromTileNumber**
