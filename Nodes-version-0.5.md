@@ -831,10 +831,10 @@ Toggle
 Use the Google Static Maps API to download map or aerialphoto
 
 ****Input****
-Latitude
-Longitude
-GoogleAPIKey
-Zoomlevel
+* Latitude
+* Longitude
+* GoogleAPIKey
+* Zoomlevel
 
 ****Output****
 * Google Satellite
@@ -850,9 +850,9 @@ Zoomlevel
 Calculate TMS(Tile Map Service) Number from a lat/lon coördinate
 
 ****Input****
-Latitude
-Longitude
-Zoomlevel
+* Latitude
+* Longitude
+* Zoomlevel
 
 ****Output****
 * strTileX
@@ -868,9 +868,9 @@ Zoomlevel
 Calculate Lat/Lon boundaries from a TileNumber in TMS(Tile Map Service)
 
 ****Input****
-*TileX
-*TileY
-*Zoomlevel
+* TileX
+* TileY
+* Zoomlevel
 
 ****Output****
 * West
@@ -886,9 +886,9 @@ Calculate Lat/Lon boundaries from a TileNumber in TMS(Tile Map Service)
 Calculate Lat/Lon boundaries from a TileNumber in TMS(Tile Map Service)
 
 ****Input****
-*TileX
-*TileY
-*Zoomlevel
+* TileX
+* TileY
+* Zoomlevel
 
 ****Output****
 * URL
@@ -902,8 +902,8 @@ Calculate Lat/Lon boundaries from a TileNumber in TMS(Tile Map Service)
 Save an System.Drawing.Bitmap object as a jpg-file
 
 ****Input****
-*System.Drawing.Bitmap
-*FileName
+* System.Drawing.Bitmap
+* FileName
 
 ****Output****
 * FileName
@@ -916,10 +916,10 @@ Save an System.Drawing.Bitmap object as a jpg-file
 Calculate the distance between 2 lat/lon coördinates in meters
 
 ****Input****
-*lat1
-*lon1
-*lat2
-*lon2
+* lat1
+* lon1
+* lat2
+* lon2
 
 ****Output****
 * Distance
@@ -932,11 +932,11 @@ Calculate the distance between 2 lat/lon coördinates in meters
 Webrequest for list of WMTS or TMS/Google webrequests for tiles. Combines them to 1 image.
 
 ****Input****
-*URLs
-*UniqueTileNumbersColumnY
-*UniqueTileNumbersRowX
-*Pixels
-*ReverseYaxis
+* URLs
+* UniqueTileNumbersColumnY
+* UniqueTileNumbersRowX
+* Pixels
+* ReverseYaxis
 
 ****Output****
 * Image
@@ -950,10 +950,10 @@ Webrequest for list of WMTS or TMS/Google webrequests for tiles. Combines them t
 Converts a double to a string
 
 ****Input****
-*CoordinateDouble
+* CoordinateDouble
 
 ****Output****
-*CoordinateString
+* CoordinateString
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.DoubleToString.png]]
@@ -964,9 +964,9 @@ Converts a double to a string
 Library with TMS Webservices
 
 ****Input****
-*TileX
-*TileY
-*Zoomlevel
+* TileX
+* TileY
+* Zoomlevel
 
 ****Output****
 *URL
@@ -980,19 +980,19 @@ Library with TMS Webservices
 Get the Tilenumbers in X and Y in the TMS Webprotocol based on a given Boundingbox in LAT/LON
 
 ****Input****
-*West
-*East
-*North
-*South
-*Zoomlevel
-*BoundingboxWidth
+* West
+* East
+* North
+* South
+* Zoomlevel
+* BoundingboxWidth
 
 ****Output****
-*TileX
-*TileY
-*WidthM
-*DeltaXinMM
-*DeltaYinMM
+* TileX
+* TileY
+* WidthM
+* DeltaXinMM
+* DeltaYinMM
 
 
 
