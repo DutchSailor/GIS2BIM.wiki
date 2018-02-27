@@ -5,6 +5,8 @@
 
 **Changes to nodes:**
 
+*WebRequestWMS is using .NET in stead of ironpython to download files.
+*WebRequestWMTS is using .NET in stead of ironpython to download files.
 
 **Other**
 ## GeoservicesLibraryNetherlands
