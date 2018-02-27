@@ -4,9 +4,12 @@
 
 
 **Changes to nodes:**
-
 *WebRequestWMS is using .NET in stead of ironpython to download files.
-*WebRequestWMTS is using .NET in stead of ironpython to download files.
+*WebRequestWMTS does not save the tiles temporary on your harddisk. Speed improved.
+
+
+
+
 
 **Other**
 ## GeoservicesLibraryNetherlands
