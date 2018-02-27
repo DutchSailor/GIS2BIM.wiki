@@ -1,15 +1,20 @@
 ## Changes 0.6
 
 **New nodes:**
-
+* WMTSWebrequest
 
 **Changes to nodes:**
-*WebRequestWMS is using .NET in stead of ironpython to download files.
-*WebRequestWMTS does not save the tiles temporary on your harddisk. Speed improved.
+* WebRequestWMS is using .NET in stead of ironpython to download files.
+* WMTSRequestAndImport does not save the tiles temporary on your harddisk. Speed improved.
+* TMS_WMTS_WebrequestAndCombineImages can be used for TMS and WMTS.
+
+**Nodes removed:**
+* CombineImage is removed. TMS_WMTS_WebrequestAndCombineImages can ben used for this.
+* WebrequestWMTS is removed.  TMS_WMTS_WebrequestAndCombineImages can ben used for this.
 
 
-
-
+**Example Workspaces:**
+* WMTS example workspace is improved with new nodes.
 
 **Other**
 ## GeoservicesLibraryNetherlands
@@ -295,26 +300,6 @@ ntb
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.DownloadAHN.png]]
 
-## WebrequestWMTS
-WMTS=Web Map Tile Service
-imports the result(images) of a webrequest based on WMTS-protocol into a view in Revit
-
-****Input****
-* WMTSwebrequest
-* temppath
-* TileRow
-* TileColumn
-* Layer
-* Zoomlevel
-
-****Output****
-* TileFiles
-* Layer
-
-****Example****
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.WebrequestWMTS.png]]
-
-
 ## WMTSGeoservicesLibraryNetherlands
 WMTS=Web Map Tile Service
 Library with webrequests of WMTS-services in the Netherlands
@@ -401,25 +386,6 @@ gives a list with tiles
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.WMTSTileListFromBbox.png]]
-
-
-## WMTSCombineImages
-
-WMTS=Web Map Tile Service
-combine all tiles to 1 images
-
-****Input****
-* ImageList
-* TileRows
-* TileColumns
-* NumberOfPixels
-* Layer
-
-****Output****
-* Watch Image
-* ImagePath
-****Example****
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.WMTSCombineImages.png]]
 
 ## ImportImageInView
 
