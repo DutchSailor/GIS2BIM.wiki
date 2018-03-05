@@ -2,6 +2,7 @@
 
 **New nodes:**
 * WMTSWebrequest
+* CzechRepublicGeoservicesLibrary
 
 **Changes to nodes:**
 * WebRequestWMS is using .NET in stead of ironpython to download files.
@@ -940,7 +941,19 @@ Get the Tilenumbers in X and Y in the TMS Webprotocol based on a given Boundingb
 * DeltaXinMM
 * DeltaYinMM
 
-
-
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.TMSGetTileNumbersFromBboxLATLON.png]]
+
+## CzechRepublicGeoservicesLibrary
+
+Geoservices in the Czech Republic. 
+
+****Input****
+* Boundingbox
+
+****Output****
+* Link
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.CzechRepublicGeoservicesLibrary.png]]
+
