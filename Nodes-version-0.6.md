@@ -28,7 +28,7 @@ Library with multiple webadresses which can be used for WFS and WMS webrequests
 * Webrequests WMS/WFS
 
 ****Example****
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.GeoservicesLibraryNetherlands.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GeoservicesLibraryNetherlands.png]]
 
 
 ## GetLocationdataNetherlands
@@ -49,7 +49,7 @@ Gives Locationdata based on adress in the Netherlands.
 * latitude
 
 ****Example****
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.GetLocationdataNetherlands.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GetLocationdataNetherlands.png]]
 
 
 ## WebrequestWMS
