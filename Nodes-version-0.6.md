@@ -8,6 +8,8 @@
 * WebRequestWMS is using .NET in stead of ironpython to download files.
 * WMTSRequestAndImport does not save the tiles temporary on your harddisk. Speed improved.
 * TMS_WMTS_WebrequestAndCombineImages can be used for TMS and WMTS.
+* TMSWebservices now includes google roads, terrain, terrain only, hybrid, standard roadmap
+
 
 **Nodes removed:**
 * CombineImage is removed. TMS_WMTS_WebrequestAndCombineImages can ben used for this.
