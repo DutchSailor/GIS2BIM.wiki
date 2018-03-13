@@ -3,6 +3,7 @@
 **New nodes:**
 * WMTSWebrequest
 * CzechRepublicGeoservicesLibrary
+* CropImage
 
 **Changes to nodes:**
 * WebRequestWMS is using .NET in stead of ironpython to download files.
@@ -10,16 +11,16 @@
 * TMS_WMTS_WebrequestAndCombineImages can be used for TMS and WMTS.
 * TMSWebservices now includes google roads, terrain, terrain only, hybrid, standard roadmap
 
-
 **Nodes removed:**
 * CombineImage is removed. TMS_WMTS_WebrequestAndCombineImages can ben used for this.
 * WebrequestWMTS is removed.  TMS_WMTS_WebrequestAndCombineImages can ben used for this.
 
-
 **Example Workspaces:**
 * WMTS example workspace is improved with new nodes.
 
-**Other**
+
+
+**Nodedescription**
 ## GeoservicesLibraryNetherlands
 Library with multiple webadresses which can be used for WFS and WMS webrequests
 
