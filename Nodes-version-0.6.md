@@ -11,7 +11,7 @@
 * WMTSRequestAndImport does not save the tiles temporary on your harddisk. Speed improved.
 * TMS_WMTS_WebrequestAndCombineImages can be used for TMS and WMTS.
 * TMSWebservices now includes google roads, terrain, terrain only, hybrid, standard roadmap
-* GeoservicesLibraryNetherlands is expaned with OGC:WMS webservices for loading Historical Cadastral Parcals and Building from 1832 from the province of Sealand!
+* GeoservicesLibraryNetherlands is expaned with OGC:WMS webservices for loading Historical Cadastral Parcals and Building from 1832 from the province of Zeeland.
 
 **Nodes removed:**
 * CombineImage is removed. TMS_WMTS_WebrequestAndCombineImages can ben used for this.
@@ -19,8 +19,8 @@
 
 **Example Workspaces:**
 * WMTS example workspace is improved with new nodes.
-
-
+* Kadaster1832 Zeeland is added(OGC:WMS service for Cadastral Parcels and Building in the dutch province of Zeeland)
+* Kadaster1832 Nederland is added. Looks for the mapnumber and url of the Historical Cadastral Maps from 1832.
 
 **Nodedescription**
 ## GeoservicesLibraryNetherlands
