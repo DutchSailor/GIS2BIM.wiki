@@ -983,5 +983,5 @@ gets WGS-84 coordinate from address with Open Streets Maps API
 
 
 ****Example****
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.GeocodingNomatimAPI.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GeocodingNomatimAPI.png]]
 
