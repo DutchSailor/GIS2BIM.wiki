@@ -23,6 +23,7 @@
 * WMTS example workspace is improved with new nodes.
 * Kadaster1832 Zeeland is added(OGC:WMS service for Cadastral Parcels and Building in the dutch province of Zeeland)
 * Kadaster1832 Nederland is added. Looks for the mapnumber and url of the Historical Cadastral Maps from 1832.
+* Different example workspaces are added, names changed.
 
 **Nodedescription**
 ## GeoservicesLibraryNetherlands
