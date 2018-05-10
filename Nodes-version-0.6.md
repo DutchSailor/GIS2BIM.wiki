@@ -5,6 +5,7 @@
 * CzechRepublicGeoservicesLibrary
 * CropImage
 * MergeImages
+* GeocodingNomatimAPI
 
 **Changes to nodes:**
 * WebRequestWMS is using .NET in stead of ironpython to download files.
@@ -962,4 +963,24 @@ Geoservices in the Czech Republic.
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.CzechRepublicGeoservicesLibrary.png]]
+
+## GeocodingNomatimAPI
+
+gets WGS-84 coordinate from address with Open Streets Maps API
+
+****Input****
+* streetname
+* housenumber
+* place
+* country
+
+****Output****
+* longitude
+* latitude
+* postalcode
+* XML
+
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/0.2/images/GIS2BIM.GeocodingNomatimAPI.png]]
 
