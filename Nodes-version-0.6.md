@@ -6,6 +6,7 @@
 * CropImage
 * MergeImages
 * GeocodingNomatimAPI
+* SetMaterialAppearanceTextureGeneric
 
 **Changes to nodes:**
 * WebRequestWMS is using .NET in stead of ironpython to download files.
@@ -984,4 +985,18 @@ gets WGS-84 coordinate from address with Open Streets Maps API
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GeocodingNomatimAPI.png]]
+
+## SetMaterialAppearanceTextureGeneric
+
+Change the values of the texture of the appearanceasset of a Revit Material of the type 'generic'
+
+****Input****
+* Material
+* TextureOffsetX
+* TextureOffsetY
+* Textrue
+
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SetMaterialAppearanceTextureGeneric.png]]
 
