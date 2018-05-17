@@ -25,6 +25,9 @@
 * Kadaster1832 Zeeland is added(OGC:WMS service for Cadastral Parcels and Building in the dutch province of Zeeland)
 * Kadaster1832 Nederland is added. Looks for the mapnumber and url of the Historical Cadastral Maps from 1832.
 * Different example workspaces are added, names changed.
+* Toposurface Set Rendermaterial.
+* Coordinate Reference System(CRS) Transform Example.
+* TMS Example Google Earth.
 
 **Nodedescription**
 ## GeoservicesLibraryNetherlands
@@ -992,9 +995,13 @@ Change the values of the texture of the appearanceasset of a Revit Material of t
 
 ****Input****
 * Material
+* TextureFileLocation
 * TextureOffsetX
 * TextureOffsetY
-* Textrue
+* TextureSizeXmm
+* TextureSizeYmm
+* LockScale
+* Angle
 
 
 ****Example****
