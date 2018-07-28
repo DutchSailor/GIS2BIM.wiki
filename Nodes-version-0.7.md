@@ -7,6 +7,8 @@
 **Nodes removed:**
 
 **Example Workspaces:**
+*From DutchGEO: AHN3 all downloadlink removed.
+
 
 
 **Nodedescription**
