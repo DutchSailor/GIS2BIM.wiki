@@ -3,6 +3,7 @@
 **New nodes:**
 
 **Changes to nodes:**
+*GeoservicesLibraryNetherlands has link for AHN3 Bladindex
 
 **Nodes removed:**
 
