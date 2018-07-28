@@ -1,7 +1,7 @@
 ## Changes 0.7
 
 **New nodes:**
-*SloveniaGeoservicesLibrary
+* SloveniaGeoservicesLibrary
 
 **Changes to nodes:**
 * GeoservicesLibraryNetherlands has link for AHN3 Bladindex.
