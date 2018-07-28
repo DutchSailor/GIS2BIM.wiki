@@ -3,16 +3,16 @@
 **New nodes:**
 
 **Changes to nodes:**
-**GeoservicesLibraryNetherlands has link for AHN3 Bladindex.
-**GetLocationdataNetherlands has 'waterschap' en 'id' value.
-**
+*GeoservicesLibraryNetherlands has link for AHN3 Bladindex.
+*GetLocationdataNetherlands has 'waterschap' en 'id' value.
+*
 
 
 
 **Nodes removed:**
 
 **Example Workspaces:**
-**From DutchGEO: AHN3 all downloadlink removed.
+*From DutchGEO: AHN3 all downloadlink removed.
 
 
 
