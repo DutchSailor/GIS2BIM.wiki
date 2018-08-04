@@ -2,6 +2,7 @@
 
 **New nodes:**
 * SloveniaGeoservicesLibrary
+* XMLXPath
 
 **Changes to nodes:**
 * GeoservicesLibraryNetherlands has link for AHN3 Bladindex.
@@ -994,3 +995,13 @@ Change the values of the texture of the appearanceasset of a Revit Material of t
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SetMaterialAppearanceTextureGeneric.png]]
 
+## XMLXpath
+
+Run an XPathquery on an xml-string
+
+****Input****
+* XMLString
+* XPathString
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.XMLXpath.png]]
