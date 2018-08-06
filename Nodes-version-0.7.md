@@ -7,7 +7,7 @@
 **Changes to nodes:**
 * GeoservicesLibraryNetherlands has link for AHN3 Bladindex.
 * GetLocationdataNetherlands has 'waterschap' en 'id' value.
-
+* DownloadAHN includes metadata from webrequest.
 
 **Nodes removed:**
 
