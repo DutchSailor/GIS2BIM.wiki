@@ -991,9 +991,21 @@ Change the values of the texture of the appearanceasset of a Revit Material of t
 * LockScale
 * Angle
 
-
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SetMaterialAppearanceTextureGeneric.png]]
+
+## SloveniaGeoservicesLibrary
+
+Geoservices in Slovenia. 
+
+****Input****
+* Boundingbox
+
+****Output****
+* Link
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SloveniaGeoservicesLibrary.png]]
 
 ## XMLXpath
 
