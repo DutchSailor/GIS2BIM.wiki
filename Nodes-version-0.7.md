@@ -3,6 +3,7 @@
 **New nodes:**
 * SloveniaGeoservicesLibrary
 * XMLXPath
+* BitmapRotateFlip
 
 **Changes to nodes:**
 * GeoservicesLibraryNetherlands has link for AHN3 Bladindex.
@@ -1017,3 +1018,15 @@ Run an XPathquery on an xml-string
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.XMLXpath.png]]
+
+## BitmapRotateFlip
+
+Rotate and or flip a bitmap
+
+****Input****
+* Bitmap
+* FlipX
+* FlipY
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.BitmapRotateFlip.png]]
