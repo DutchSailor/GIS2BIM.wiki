@@ -1021,7 +1021,7 @@ Run an XPathquery on an xml-string
 
 ## BitmapRotateFlip
 
-Rotate and or flip a bitmap
+Rotate and/or flip a bitmap/image
 
 ****Input****
 * Bitmap
