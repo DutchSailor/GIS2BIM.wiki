@@ -1019,6 +1019,7 @@ Run an XPathquery on an xml-string
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.XMLXpath.png]]
 
+
 ## BitmapRotateFlip
 
 Rotate and/or flip a bitmap/image
