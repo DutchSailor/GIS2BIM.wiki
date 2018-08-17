@@ -4,9 +4,6 @@
 * SloveniaGeoservicesLibrary
 * XMLXPath
 * BitmapRotateFlip
-
-
-* BitmapMakeTransparant
 * BitmapMerge
 
 **Changes to nodes:**
