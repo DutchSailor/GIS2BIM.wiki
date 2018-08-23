@@ -5,7 +5,7 @@
 * XMLXPath
 * BitmapRotateFlip
 * BitmapMerge
-* BGTCurves
+* BGTGeometry
 
 **Changes to nodes:**
 * GeoservicesLibraryNetherlands has link for AHN3 Bladindex.
@@ -1034,3 +1034,15 @@ Rotate and/or flip a bitmap/image
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.BitmapRotateFlip.png]]
+
+
+## BGTGeometry
+
+Returns BGT-curves and metadata.
+
+****Input****
+
+****Output****
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.BGTGeometry.png]]
