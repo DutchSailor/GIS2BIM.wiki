@@ -5,6 +5,7 @@
 * XMLXPath
 * BitmapRotateFlip
 * BitmapMerge
+* BGTCurves
 
 **Changes to nodes:**
 * GeoservicesLibraryNetherlands has link for AHN3 Bladindex.
