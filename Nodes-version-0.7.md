@@ -4,7 +4,6 @@
 * SloveniaGeoservicesLibrary
 * XMLXPath
 * BitmapRotateFlip
-* BitmapMerge
 * BGTGeometry
 
 **Changes to nodes:**
