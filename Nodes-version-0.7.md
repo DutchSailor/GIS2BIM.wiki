@@ -4,7 +4,9 @@
 * SloveniaGeoservicesLibrary
 * XMLXPath
 * BitmapRotateFlip
+* FilterGMLPoints
 * BGTGeometry
+
 
 **Changes to nodes:**
 * GeoservicesLibraryNetherlands has link for AHN3 Bladindex.
@@ -230,7 +232,7 @@ set width of imported raster image
 
 ## FilterGML
 
-filter GML-file based on boundingbox
+filter GML-file based on boundingbox and creates curves and points belonging to this curves.
 
 ****Input****
 * gmlFile
@@ -1045,3 +1047,18 @@ Returns BGT-curves and metadata.
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.BGTGeometry.png]]
+
+## FilterGMLPointsMetadata
+
+Filter GML-file based on boundingbox and create points and belonging meta-data
+
+****Input****
+* gmlFile
+* XPathPoints
+* XPathMetadata
+* coordinateX
+* coordinateY
+* boundingboxWidthHeight
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.FilterGMLPointsMetadata.png]]
