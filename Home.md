@@ -8,8 +8,8 @@
 
 [[Nodes version 0.5]]
 
-[[Nodes version 0.6]](Current Release)
+[[Nodes version 0.6]]
 
-[[Nodes version 0.7]]
+[[Nodes version 0.7]](Current Release)
 
 [[New nodes]]
