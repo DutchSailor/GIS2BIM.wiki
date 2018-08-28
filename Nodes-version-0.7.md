@@ -4,7 +4,7 @@
 * SloveniaGeoservicesLibrary
 * XMLXPath
 * BitmapRotateFlip
-* FilterGMLPoints
+* FilterGMLPointsMetadata
 * BGTGeometry
 
 
