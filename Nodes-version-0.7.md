@@ -1039,7 +1039,7 @@ Rotate and/or flip a bitmap/image
 
 ## BGTGeometry
 
-Returns BGT-curves and metadata.
+Returns BGT-curves and metadata using the BGT-direct download method.
 
 ****Input****
 
