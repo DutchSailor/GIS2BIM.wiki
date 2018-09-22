@@ -12,4 +12,6 @@
 
 [[Nodes version 0.7]](Current Release)
 
+[[Nodes version 0.8]]
+
 [[New nodes]]
