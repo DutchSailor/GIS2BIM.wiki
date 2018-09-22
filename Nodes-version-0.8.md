@@ -1,7 +1,7 @@
 ## Changes 0.8
 
 **New nodes:**
-* 
+* WebrequestCredentials
 
 **Changes to nodes:**
 * SloveniaGeoservicesLibrary expanded with Cadastral Parcels as WFS.
@@ -1054,3 +1054,16 @@ Filter GML-file based on boundingbox and create points and belonging meta-data
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.FilterGMLPointsMetadata.png]]
+
+
+## WebrequestCredentials
+
+Webrequest with username and password
+
+****Input****
+* url
+* username
+* password
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.WebrequestCredentials.png]]
