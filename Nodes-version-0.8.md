@@ -2,9 +2,11 @@
 
 **New nodes:**
 * WebrequestCredentials
+* WFSBGTGeometry
 
 **Changes to nodes:**
 * SloveniaGeoservicesLibrary expanded with Cadastral Parcels as WFS.
+* PTStoPoints improved
 
 **Nodes removed:**
 
@@ -1067,3 +1069,15 @@ Webrequest with username and password
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.WebrequestCredentials.png]]
+
+
+## WFSBGTGeometry
+
+Returns BGT-curves and metadata using the beta WFS BGT method.
+
+****Input****
+
+****Output****
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.WFSBGTGeometry.png]]
