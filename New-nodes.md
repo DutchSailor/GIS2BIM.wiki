@@ -6,9 +6,6 @@ To do list:
 * OSMPopulateBuildingData
 * 3DObjectCreateImport
 
-### WebrequestActions
-* SetTopoSurfaceMaterialWithImage
-
 ### Geometry
 * CreateSiteFamilyFromPolygon
 
@@ -28,7 +25,6 @@ To do list:
 * ImportGEFUnderToposurface
 * ConnectMultipleGEFFiles
 * ImportXMLBRODrilling
-
 
 ### DutchGEO
 * BGT3D
