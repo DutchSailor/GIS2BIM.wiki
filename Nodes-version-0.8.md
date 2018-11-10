@@ -1016,7 +1016,7 @@ Run an XPathquery on an xml-string
 * XPathString
 
 ****Example****
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.XMLXpath.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.XMLXPath.png]]
 
 
 ## BitmapRotateFlip
