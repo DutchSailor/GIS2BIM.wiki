@@ -6,7 +6,8 @@
 
 **Changes to nodes:**
 * SloveniaGeoservicesLibrary expanded with Cadastral Parcels as WFS.
-* PTStoPoints improved
+* PTStoPoints improved.
+* GeoservicesLibraryNetherlands has now a BAG 3D-server.
 
 **Nodes removed:**
 
@@ -14,8 +15,6 @@
 * From DutchGEO: AHN3 all downloadlink removed.
 * Slovenia Cadastre added.
 * From DutchGEO: BAG 3D WFS added.
-
-
 
 
 **Nodedescription**
