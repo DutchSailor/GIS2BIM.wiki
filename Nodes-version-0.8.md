@@ -4,7 +4,6 @@
 * WebrequestCredentials
 * WFSBGTGeometry
 
-
 **Changes to nodes:**
 * SloveniaGeoservicesLibrary expanded with Cadastral Parcels as WFS.
 * PTStoPoints improved
@@ -14,6 +13,8 @@
 **Example Workspaces:**
 * From DutchGEO: AHN3 all downloadlink removed.
 * Slovenia Cadastre added.
+* From DutchGEO: BAG 3D WFS added.
+
 
 
 
