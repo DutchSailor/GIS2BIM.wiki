@@ -1,7 +1,6 @@
 * ImportXMLBRO
 
 To do list:
-
 * 3DObjectCreateFamily
 * OSMPopulateBuildingData
 * 3DObjectCreateImport
@@ -28,6 +27,5 @@ To do list:
 
 ### DutchGEO
 * BGT3D
-* ToposurfaceFromPointcloud
 * PopulateSiteFamilyWithBAGData
 * PopulateSiteFamilyWithAddionalData
