@@ -6,6 +6,9 @@
 **Changes to nodes:**
 * GetRevitSiteLocation debugged
 * ImportImageInView rewritten in Python. Speed extremly improved from 30 seconds to 1 second
+* PTStoPoints improved
+* WMTSTileListFromBbox debugged
+* WMTSZoomLevelTileRow debugged
 
 **Nodes removed:**
 
