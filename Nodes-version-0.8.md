@@ -1,13 +1,20 @@
-## Changes 0.8
+## Changes 0.8.1
 
 **New nodes:**
 * WebrequestCredentials
 * WFSBGTGeometry
+* PDOKReverseGeocodingNetherlands
 
 **Changes to nodes:**
 * SloveniaGeoservicesLibrary expanded with Cadastral Parcels as WFS.
 * PTStoPoints improved.
 * GeoservicesLibraryNetherlands has now a BAG 3D-server.
+* Luchtfoto 2018 added to GeoservicesLibraryNetherlands
+* GetRevitSiteLocation debugged
+* ImportImageInView rewritten in Python. Speed extremly improved from 30 seconds to 1 second
+* PTStoPoints improved
+* WMTSTileListFromBbox debugged
+* WMTSZoomLevelTileRow debugged
 
 **Nodes removed:**
 
