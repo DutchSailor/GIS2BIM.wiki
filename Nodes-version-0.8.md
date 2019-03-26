@@ -1,5 +1,7 @@
 ## Changes 0.8.1
 
+* Migrated to Dynamo 2.0
+
 **New nodes:**
 * WebrequestCredentials
 * WFSBGTGeometry
