@@ -1,9 +1,12 @@
 
-### DutchGEO
+To do list:
+* CPython node
+* Integrate GDAL.net probably with: https://www.nuget.org/packages/GDAL.NET/
+* GeoTIFF
 * BGT3D
 * BGT2D lines
 * BGT2D filled Regions
-* Donut
+* BGT Donut
 * BAG 3D improvements
 
 * ImportXMLBRO
