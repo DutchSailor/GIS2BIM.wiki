@@ -1,3 +1,11 @@
+
+### DutchGEO
+* BGT3D
+* BGT2D lines
+* BGT2D filled Regions
+* Donut
+* BAG 3D improvements
+
 * ImportXMLBRO
 
 To do list:
@@ -25,10 +33,4 @@ To do list:
 * ConnectMultipleGEFFiles
 * ImportXMLBRODrilling
 
-### DutchGEO
-* BGT3D
-* BGT2D lines
-* BGT2D filled Regions
-* Donut
-* PopulateSiteFamilyWithBAGData
-* PopulateSiteFamilyWithAddionalData
+
