@@ -27,5 +27,8 @@ To do list:
 
 ### DutchGEO
 * BGT3D
+* BGT2D lines
+* BGT2D filled Regions
+* Donut
 * PopulateSiteFamilyWithBAGData
 * PopulateSiteFamilyWithAddionalData
