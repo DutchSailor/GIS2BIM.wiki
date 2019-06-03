@@ -10,7 +10,8 @@
 **Nodes removed:**
 
 **Example Workspaces:**
-* 
+* Open Street Map 3D Example added.
+* BAG 3D example speed improved.
 
 
 **Nodedescription**
