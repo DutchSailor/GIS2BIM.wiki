@@ -8,6 +8,8 @@
 *
 
 **Nodes removed:**
+* GIS2BIM.WFSBGTGeometry: WFS-server not available anymore
+
 
 **Example Workspaces:**
 * Open Street Map 3D Example added.
