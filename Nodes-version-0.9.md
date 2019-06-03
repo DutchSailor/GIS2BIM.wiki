@@ -4,7 +4,8 @@
 
 
 **Changes to nodes:**
-
+**GIS2BIM.GeoservicesLibraryNetherlands has new server 'geluidskaart alle bronnen'
+**
 
 **Nodes removed:**
 
