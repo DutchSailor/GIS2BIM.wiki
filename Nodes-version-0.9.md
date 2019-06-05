@@ -1,7 +1,7 @@
 ## Changes 0.9
 
 **New nodes:**
-
+* GIS2BIM.LocationAnalysisNetherlands
 
 **Changes to nodes:**
 * GIS2BIM.GeoservicesLibraryNetherlands has new server 'geluidskaart alle bronnen'
