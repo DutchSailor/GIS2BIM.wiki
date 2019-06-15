@@ -3,6 +3,7 @@
 **New nodes:**
 * GIS2BIM.LocationAnalysisNetherlands
 * GIS2BIM.AHN3ToPoints
+* GeotiffReader.Read
 
 **Changes to nodes:**
 * GIS2BIM.GeoservicesLibraryNetherlands has new server 'geluidskaart alle bronnen'
