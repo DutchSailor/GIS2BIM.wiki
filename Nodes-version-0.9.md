@@ -1093,3 +1093,45 @@ Reverse geocoding using the PDOK-server in the netherlands
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.PDOKReverseGeocodingNetherlands.png]]
+
+## LocationAnalysisNetherlands
+
+Locationanalysis of a location in The Netherlands using a lot of servers.
+
+****Input****
+* Rdx
+* Rdy
+* WidthSmallBoundingbox
+* WidthMediumBoundingbox
+* WidthLargeBoundingbox
+
+****Output****
+* Images
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.LocationAnalysisNetherlands.png]]
+
+## GeotiffReader.Read
+
+Read a Geotiff file and extract the metadata(coordinates and heights) into a list
+
+****Input****
+* Filelocation
+
+****Output****
+* Metadata
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GeotiffReader.png]]
+
+## AHN3ToPoints
+Perform a WCS(Web Coverage Service) webrequest based on a RD-coordinate. Retrieve a Geotiff file. Read the metadata and create a list of dynamopoints.
+
+****Input****
+* Filelocation
+
+****Output****
+* Metadata
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.AHN3ToPoints.png]]
