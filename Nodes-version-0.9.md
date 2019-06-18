@@ -1125,6 +1125,7 @@ Read a Geotiff file and extract the metadata(coordinates and heights) into a lis
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GeotiffReader.png]]
 
 ## AHN3ToPoints
+
 Perform a WCS(Web Coverage Service) webrequest based on a RD-coordinate. Retrieve a Geotiff file. Read the metadata and create a list of dynamopoints.
 
 ****Input****
