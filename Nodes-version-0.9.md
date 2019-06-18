@@ -7,17 +7,15 @@
 
 **Changes to nodes:**
 * GIS2BIM.GeoservicesLibraryNetherlands has new server 'geluidskaart alle bronnen'
-* GIS2BIM.WebrequestWMS2 default timeout set to 30 seconds.
 * GIS2BIM.CropImage debugged
 
 **Nodes removed:**
 * GIS2BIM.WFSBGTGeometry: WFS-server not available anymore
 
-
 **Example Workspaces:**
 * Open Street Map 3D Example added.
 * BAG 3D example speed improved.
-
+* BAG 3D 
 
 **Nodedescription**
 ## GeoservicesLibraryNetherlands
