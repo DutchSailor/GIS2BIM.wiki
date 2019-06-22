@@ -1,21 +1,14 @@
-## Changes 0.9
+## Changes 0.10
 
 **New nodes:**
-* GIS2BIM.LocationAnalysisNetherlands
-* GIS2BIM.AHN3ToPoints
-* GeotiffReader.Read
+* GIS2BIM.BAG3D
 
 **Changes to nodes:**
-* GIS2BIM.GeoservicesLibraryNetherlands has new server 'geluidskaart alle bronnen'
-* GIS2BIM.CropImage debugged
 
 **Nodes removed:**
-* GIS2BIM.WFSBGTGeometry: WFS-server not available anymore
+
 
 **Example Workspaces:**
-* Open Street Map 3D Example added.
-* BAG 3D example speed improved.
-* BAG 3D 
 
 **Nodedescription**
 ## GeoservicesLibraryNetherlands
