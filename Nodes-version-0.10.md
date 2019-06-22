@@ -1135,10 +1135,13 @@ Perform a WCS(Web Coverage Service) webrequest based on a RD-coordinate. Retriev
 Perform a WFS(Web Feature Service) webrequest based on a boundingbox of RD-coordinates(28992). Retrieve an xml-file. Read the metadata and create 3D-solids. Maximum of 1000 buildings per request.
 
 ****Input****
-* Filelocation
+* 3D BAG TU Delft(OGC WFS)
+* rdx
+* rdy
 
 ****Output****
 * Metadata
+* Solids
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.BAG3D.png]]
