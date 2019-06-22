@@ -3,16 +3,11 @@ To do list:
 * CPython node
 * GDAL as nodes
 * Integrate GDAL.net probably with: https://www.nuget.org/packages/GDAL.NET/
-* GeoTIFF
 * BGT3D
 * BGT2D lines
 * BGT2D filled Regions
 * BGT Donut
-* BAG 3D improvements
-
 * ImportXMLBRO
-
-To do list:
 * 3DObjectCreateFamily
 * OSMPopulateBuildingData
 * 3DObjectCreateImport
