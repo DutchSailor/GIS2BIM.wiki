@@ -2,4 +2,4 @@
 
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/imagesworkflows/GIS2BIM.ImportImageInView.png]]
 
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/imagesworkflows/ImportImageInView.zip]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/ImportImageInView.zip]]
