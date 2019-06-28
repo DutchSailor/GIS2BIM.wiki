@@ -3,3 +3,9 @@
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/imagesworkflows/GIS2BIM.ImportImageInView.png]]
 
 [[Download Dynamo Graph|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/ImportImageInView.zip]]
+
+**3D BAG**
+
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/imagesworkflows/GIS2BIM.BAG3D.png]]
+
+[[Download Dynamo Graph|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/BAG 3D.zip]]
