@@ -28,11 +28,6 @@
 
 .
 
-.
-
-.
-
-
 **4) Location Analysis**
 This workflows contains a location analysis of a given location within the Netherlands.
 
