@@ -1,10 +1,10 @@
 ## Changes 0.10
 
 **New nodes:**
-* GIS2BIM.BAG3D
+
 
 **Changes to nodes:**
-* GeoserviceLibraryNetherlands works correctly with rectangle WMS-requests(the height of the image is changed)
+
 
 **Nodes removed:**
 
