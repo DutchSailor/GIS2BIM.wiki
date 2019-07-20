@@ -8,19 +8,11 @@
 
 .
 
-.
-
-.
-
 **2) 3D BAG**
 
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/imagesworkflows/GIS2BIM.BAG 3D.png]]
 
 [[Download Dynamo Graph 3D BAG|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/BAG 3D.zip]]
-
-.
-
-.
 
 .
 
@@ -49,10 +41,6 @@ This workflows contains a location analysis of a given location within the Nethe
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/imagesworkflows/GIS2BIM.LocationAnalysis2.png]]
 
 [[Download Dynamo Graph AHN GeoTiff|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/LocationAnalysisNetherlands.zip]]
-
-.
-
-.
 
 .
 
