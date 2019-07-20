@@ -40,15 +40,15 @@ This workflows contains a location analysis of a given location within the Nethe
 
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/imagesworkflows/GIS2BIM.LocationAnalysis2.png]]
 
-[[Download Dynamo Graph AHN GeoTiff|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/LocationAnalysisNetherlands.zip]]
+[[Download Dynamo Graph Location Analysis|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/LocationAnalysisNetherlands.zip]]
 
 .
 
 .
 
 **5) Web Map Service**
-This workflow shows how to perform a Web Map Service Request. 
+This workflow shows how to perform a Web Map Service Request in Belgium.
 
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/imagesworkflows/GIS2BIM.WebMapService.png]]
 
-[[Download Dynamo Graph AHN GeoTiff|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/WebMapService.zip]]
+[[Download Dynamo Graph Web Map Service|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/WebMapService.zip]]
