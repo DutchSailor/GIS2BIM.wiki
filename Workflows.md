@@ -37,8 +37,8 @@
 **Location Analysis**
 This workflows contains a location analysis of a given location within the Netherlands.
 
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/imagesworkflows/GIS2BIM.GIS2BIM.LocationAnalysis1.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/imagesworkflows/GIS2BIM.LocationAnalysis1.png]]
 
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/imagesworkflows/GIS2BIM.GIS2BIM.LocationAnalysis2.png]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/imagesworkflows/GIS2BIM.LocationAnalysis2.png]]
 
 [[Download Dynamo Graph AHN GeoTiff|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/LocationAnalysisNetherlands.zip]]
