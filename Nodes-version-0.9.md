@@ -4,9 +4,12 @@
 * GIS2BIM.LocationAnalysisNetherlands
 * GIS2BIM.AHN3ToPoints
 * GeotiffReader.Read
+* GIS2BIM.BAG3D
+
 
 **Changes to nodes:**
 * GIS2BIM.GeoservicesLibraryNetherlands has new server 'geluidskaart alle bronnen'
+* GIS2BIM.GeoserviceLibraryNetherlands works correctly with rectangle WMS-requests(the height of the image is changed)
 * GIS2BIM.CropImage debugged
 
 **Nodes removed:**
