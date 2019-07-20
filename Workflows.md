@@ -2,7 +2,7 @@
 
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/imagesworkflows/GIS2BIM.ImportImageInView.png]]
 
-[[Download Dynamo Graph|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/ImportImageInView.zip]]
+[[Download Dynamo Graph Import Image in View|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/ImportImageInView.zip]]
 
 
 
@@ -10,7 +10,7 @@
 
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/imagesworkflows/GIS2BIM.BAG 3D.png]]
 
-[[Download Dynamo Graph|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/BAG 3D.zip]]
+[[Download Dynamo Graph 3D BAG|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/BAG 3D.zip]]
 
 
 
@@ -18,5 +18,5 @@
 
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/imagesworkflows/GIS2BIM.GeoTIFF.png]]
 
-[[Download Dynamo Graph|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/GeoTIFF.zip]]
+[[Download Dynamo Graph AHN GeoTiff|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows/GeoTIFF.zip]]
 
