@@ -2,7 +2,8 @@
 
 **New nodes:**
 * GeoservicesLibraryScotland
-
+* GoogleEarth
+* SVGToCurves
 
 **Changes to nodes:**
 
