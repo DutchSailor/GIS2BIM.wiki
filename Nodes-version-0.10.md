@@ -6,7 +6,7 @@
 * SVGToCurves
 
 **Changes to nodes:**
-
+*GeoservicesLibraryNetherlands: several WMS SVG-servers added.
 
 **Nodes removed:**
 
