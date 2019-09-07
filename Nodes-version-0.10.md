@@ -1,6 +1,7 @@
 ## Changes 0.10
 
 **New nodes:**
+* GeoservicesLibraryScotland
 
 
 **Changes to nodes:**
@@ -1146,3 +1147,17 @@ Perform a WFS(Web Feature Service) webrequest based on a boundingbox of RD-coord
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.BAG3D.png]]
+
+
+##GeoservicesLibraryScotland
+
+Geoservices in Scotland. 
+
+****Input****
+* Boundingbox
+
+****Output****
+* Link
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GeoservicesLibraryScotland.png]]
