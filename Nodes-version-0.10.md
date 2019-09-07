@@ -1178,3 +1178,20 @@ View Google Earth
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GoogleEarth.png]]
+
+## SVGToCurves
+
+Convert an SVG(Vector) to Dynamo Curves and surfaces
+
+****Input****
+* SVGString
+* WidthPixels
+* HeightPixels
+* WidthMeters
+* HeightMeters
+
+****Output****
+* Curves & Faces
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SVGToCurves.png]]
