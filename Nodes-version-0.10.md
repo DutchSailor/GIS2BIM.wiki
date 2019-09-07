@@ -1162,3 +1162,19 @@ Geoservices in Scotland.
 
 ****Example****
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GeoservicesLibraryScotland.png]]
+
+## GoogleEarth 
+
+View Google Earth
+
+****Input****
+* Latitude
+* Longitude
+* WidthBoundingBox
+* Zoomlevel
+
+****Output****
+* Google Satellite Image
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.GoogleEarth.png]]
