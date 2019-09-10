@@ -4,6 +4,7 @@
 * GeoservicesLibraryScotland
 * GoogleEarth
 * SVGToCurves
+* GeometryTree
 
 **Changes to nodes:**
 * GeoservicesLibraryNetherlands: several WMS SVG-servers added.
@@ -1189,6 +1190,20 @@ Convert an SVG(Vector) to Dynamo Curves and surfaces
 * HeightPixels
 * WidthMeters
 * HeightMeters
+
+****Output****
+* Curves & Faces
+
+****Example****
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images/GIS2BIM.SVGToCurves.png]]
+
+
+## GeometryTree
+
+Create a tree of dynamo geometry
+
+****Input****
+* H
 
 ****Output****
 * Curves & Faces
