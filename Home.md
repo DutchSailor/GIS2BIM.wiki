@@ -2,9 +2,9 @@
 
 [[Workflows]]
 
-[[Nodes version 0.10]](Current Release)
+[[Nodes version 0.10]](Current Release) (Last version in Dynamo 1.3)
 
-[[Nodes version 0.11]](Next version Dynamo 2.x)
+[[Nodes version 0.11]](Dynamo 2.x)
 
 [[New nodes]]
 
