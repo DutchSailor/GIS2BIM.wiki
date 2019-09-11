@@ -17,38 +17,7 @@ Severa
 
 | Category| Nodename| Nodedescription| Image|
 | --- | --- | --- | --- |
-| test | test | test | [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images2x/GIS2BIM_ArcGIS_REST_API_QUERY.png]]|
-
-ARCGIS
-* ArcGIS_REST_API_QUERY
-
-COORDINATES
-* CreateBoundingBox
-* CreateBoundingBoxLATLONG
-* DistanceBetweenCoordinatesWGS84
-* DoubleToString
-* GetMortonCodeCoordinate
-* GetSharedCoordinate
-* SearchCRS
-* SetSharedCoordinate
-* TransformCRS_epsg
-
-DUTCHGEO
-* AHN3ToPoints
-* BAG3D
-* BGT2D
-
-
-
-#ARCGIS
-
-## ArcGIS_REST_API_QUERY
-
-ArcGIS query to webservers using the REST api. For documentation see: http://help.arcgis.com/en/arcgisserver/10.0/apis/rest/gettingstarted.html 
-
-
-****Example****
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images2x/GIS2BIM_ArcGIS_REST_API_QUERY.png]]
+| ARCGIS| ArcGIS_REST_API_QUERY| ArcGIS query to webservers using the REST api. For documentation see: http://help.arcgis.com/en/arcgisserver/10.0/apis/rest/gettingstarted.html | [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images2x/GIS2BIM_ArcGIS_REST_API_QUERY.png]]|
 
 #COORDINATES
 
