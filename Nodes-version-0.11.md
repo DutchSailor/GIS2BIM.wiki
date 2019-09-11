@@ -13,7 +13,7 @@ PLEASE NOTE BIG CHANGES AND RESTRUCTURING
 * All coordinate-inputs are now double(not string)
 
 **Nodes removed:**
-Severa
+Several
 
 |Cat/Nodename|Image|
 | --- | --- | 
@@ -21,21 +21,7 @@ Severa
 |ArcGIS_REST_API_QUERY|  [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images2x/GIS2BIM_ArcGIS_REST_API_QUERY.png]]|
 |## COORDINATES|
 |CreateBoundingBox|[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images2x/GIS2BIM_CreateBoundingBox.png]]|
-
-
-
-
-## Create boundingboxstring in syntax to use in webrequests.
-
-****Example****
-
-
-## CreateBoundingBoxLATLONG
-
-create boundingbox with from lat/long coordinate in degrees
-
-****Example****
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images2x/GIS2BIM_CreateBoundingBoxLATLONG.png]]
+|CreateBoundingBoxLATLONG|{[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images2x/GIS2BIM_CreateBoundingBoxLATLONG.png]]
 
 ## DistanceBetweenCoordinatesWGS84
 
