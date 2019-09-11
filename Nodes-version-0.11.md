@@ -16,7 +16,7 @@ PLEASE NOTE BIG CHANGES AND RESTRUCTURING
 Severa
 
 | Category| Nodename| Image|
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | ARCGIS| ArcGIS_REST_API_QUERY|  [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images2x/GIS2BIM_ArcGIS_REST_API_QUERY.png]]|
 
 #COORDINATES
