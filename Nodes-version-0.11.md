@@ -1,14 +1,16 @@
 ## Changes 0.11
+PLEASE NOTE BIG CHANGES AND RESTRUCTURING
 
 **New nodes:**
 
 
 **Changes to nodes:**
+
 * All nodes renamed due to namegivingpolicies in Dynamo 2.x
 * Several incorrect nodenames changed.
 * Wiki restructured.
 * Inputtypes of nodes changed.
-
+* All coordinate-inputs are now double(not string)
 
 **Nodes removed:**
 
