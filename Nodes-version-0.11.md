@@ -17,9 +17,9 @@ Severa
 
 |Cat/Nodename|Image|
 | --- | --- | 
-|##ARCGIS| 
+|## ARCGIS| 
 |ArcGIS_REST_API_QUERY|  [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images2x/GIS2BIM_ArcGIS_REST_API_QUERY.png]]|
-|##COORDINATES|
+|## COORDINATES|
 |CreateBoundingBox|[[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images2x/GIS2BIM_CreateBoundingBox.png]]|
 
 
