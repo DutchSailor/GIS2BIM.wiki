@@ -13,6 +13,11 @@ PLEASE NOTE BIG CHANGES AND RESTRUCTURING
 * All coordinate-inputs are now double(not string)
 
 **Nodes removed:**
+Severa
+
+| Category| Nodename| Nodedescription| Image|
+| --- | --- | --- | --- |
+| test | test | test | test |
 
 ARCGIS
 * ArcGIS_REST_API_QUERY
