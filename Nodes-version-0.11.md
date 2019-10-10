@@ -3,7 +3,7 @@ PLEASE NOTE BIG CHANGES AND RESTRUCTURING
 DOCUMENTATION IN PROGRESS
 
 **New nodes:**
-
+* GoogleStreetViewAPI
 
 **Changes to nodes:**
 
