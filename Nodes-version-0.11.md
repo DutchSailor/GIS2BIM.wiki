@@ -16,14 +16,14 @@ DOCUMENTATION UPDATE IN PROGRESS
 **Nodes removed:**
 Several
 
-#ARCGIS
+# ARCGIS
 
 ## ArcGIS_REST_API_QUERY|
 
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images2x/GIS2BIM_ArcGIS_REST_API_QUERY.png]]|
 
 
-#COORDINATES
+# COORDINATES
 
 ## CreateBoundingBox
 
@@ -61,7 +61,7 @@ Several
 
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/nodes/images2x/GIS2BIM_TransformCRS_epsg.png]]
 
-#DUTCHGEO
+# DUTCHGEO
 
 ## AHN3ToPoints
 
