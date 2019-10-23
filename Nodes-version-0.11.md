@@ -4,6 +4,7 @@ DOCUMENTATION UPDATE IN PROGRESS
 
 **New nodes:**
 * GoogleStreetViewAPI
+* WMTS_TMSNetherlands
 
 **Changes to nodes:**
 
