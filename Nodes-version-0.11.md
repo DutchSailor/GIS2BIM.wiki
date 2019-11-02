@@ -13,6 +13,7 @@ DOCUMENTATION UPDATE IN PROGRESS
 * Wiki restructured.
 * Inputtypes of nodes changed.
 * All coordinate-inputs are now double(not string)
+* CreateDetailLinesFromPolygons improved thanks to Teun de Vries, Roos&Ros Architecten. 
 
 **Nodes removed:**
 Several
