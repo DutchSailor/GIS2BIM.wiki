@@ -5,6 +5,7 @@ DOCUMENTATION UPDATE IN PROGRESS
 **New nodes:**
 * GoogleStreetViewAPI
 * WMTS_TMSNetherlands
+* GMLCoordinateListToGeometry
 
 **Changes to nodes:**
 
