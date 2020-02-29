@@ -13,6 +13,12 @@
 * Sla een project altijd op. Anders werken de scripts niet. Het defaultpad om afbeeldingen tijdelijk op de te slaan is namelijk in dezelfde map als het revit-project.
 * Alle gebruikersinstellingen(teksttype, lijnstijlen, filled regions familytemplatepaths, shared parameternamen, materiaalnamen)  voor de graphs worden uitgelezen uit GIS2BIM_CompanySettings. Je hoeft dus alleen deze node aan te passen naar je eigen Revittemplate instellingen en vervolgens op te slaan. 
 
+**Implementie**
+* Revit 2020.2+Dynamo 2.3
+* Installeer GIS2BIM for Dynamo 2.x en de gebruikte packages.
+* Plaats de settingsnode in Dynamo'.
+* Pas de node aan met je eigen instellingen.
+
 **Toelichting per script hoe het werkt.**
 
 **1 Geocoding & views**
