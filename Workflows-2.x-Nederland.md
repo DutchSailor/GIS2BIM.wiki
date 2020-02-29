@@ -1,10 +1,10 @@
 [[Implementatiehandleiding]]
 
-Geocoding
+**Geocoding**
 * Bepaal locatie m.b.v. Revit Site Location
 * Bepaal locatie m.b.v. Adres
 
-Rasterdata
+**Rasterdata**
 * Luchtfoto 2016
 * Luchtfoto 2017
 * Luchtfoto 20181
@@ -15,10 +15,10 @@ Rasterdata
 * Natura2000
 * Opentopo
 
-Vectordata
+**Vectordata**
 * Kadaster+BAG 2D
 * Bouwvlak bestemmingsplan
 
-3D data
+**3D data**
 * 3D BAG 
 * AHN3 Toposurface
