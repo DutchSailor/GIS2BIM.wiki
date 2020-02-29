@@ -3,6 +3,7 @@
 **Geocoding**
 * Bepaal locatie m.b.v. Revit Site Location
 * Bepaal locatie m.b.v. Adres
+* Create views
 
 **Rasterdata**
 * Luchtfoto 2016
