@@ -1,10 +1,10 @@
 
-**Inleiding **
+**Inleiding**
 * Dynamoversie: 2.3
 * Revitversie: 2020.2
 * GIS2BIM-versie: 0.11.10
 
-**Gebruikte packages **
+**Gebruikte packages**
 * Clockwork for Dynamo 2.x
 * GIS2BIM for Dynamo 2.x 
 
