@@ -59,4 +59,4 @@ Op basis van een WFS van de TU-delft wordt data opgehaald van maximaal 1000 gebo
 * AHN3 Toposurface
 Er wordt met WCS een geotiffbestand opgehaald met hoogtedata met een resolutie van 50 cm. Vervolgens wordt deze data hieruit gelezen. Daar wordt een toposurface gemaakt m.b.v. deze hoogtedata.
 
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/4%AHN3.gif]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/4%20AHN3.gif]]
