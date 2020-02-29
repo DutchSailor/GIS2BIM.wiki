@@ -1,4 +1,4 @@
-[[Implementatiehandleiding]]
+[[Gebruikshandleiding]]
 
 [[Download onderstaande scripts|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland.zip]]
 
