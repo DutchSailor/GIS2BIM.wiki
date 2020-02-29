@@ -37,7 +37,5 @@
 
 **3 Vectordata kadaster+BAG** [[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/3.1%20Kadaster%2BBAG.gif]]
 
-**3 Vectordata kadaster+BAG** [[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/3.1%20Kadaster%2BBAG.gif]]
-
 **4 3D Data** 
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/4.%20AHN3%2Bgebouwen%203D.gif]]
