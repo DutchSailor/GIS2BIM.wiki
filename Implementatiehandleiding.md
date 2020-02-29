@@ -17,6 +17,7 @@
 **1 Geocoding & views**
 * Create views
 Er worden een aantal floorplan views gemaakt die gebruikt kunnen worden om 2D GIS-data in te laden.
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/1%20Toelichting%20Settingsnode.gif]]
 
 * Bepaal locatie m.b.v. Revit Site Location
 Dit kun je zonder dynamoscript doen in Revit Site Location. Deze locatiegegevens(WGS84) worden gebruikt als projectlocatie.
@@ -28,7 +29,8 @@ Gebruik de PDOK-server om op basis van een adres een RD-coordinaat/WGS84 op te h
 * Luchtfoto 2016
 Maakt een boundingbox rondom de projectlocatie op basis van RD-coordinaten. Vervolgens via WMS een afbeelding ophalen en opslaan. Daarna importeren in de current view.
 
-Idem.
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/2%20WMS.gif]]
+
 * Luchtfoto 2017
 * Luchtfoto 20181
 * Geluidskaart alle bronnen
@@ -37,12 +39,23 @@ Idem.
 * BGT
 * Natura2000
 * Opentopo
+(bovenstaande scripts idem)
 
 **3 Vectordata**
 * Kadaster+BAG 2D
+Haalt de kadastrale kaart binnen met sectienummers e.d. Het wordt gecombineerd met het BAG. In 2D filled regions en detaillijnen. De lijntypes e.d. zijn vooraf in te stellen.
+
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/3%20Kadaster%2BBAG%202D.gif]]
+
 * Bouwvlak bestemmingsplan
+
+
 
 **4 3D data**
 * 3D BAG 
-* AHN3 Toposurface
+Op basis van een WFS van de TU-delft wordt data opgehaald van maximaal 1000 gebouwen uit het BAG met hoogtedata t.o.v. NAP.
 
+* AHN3 Toposurface
+Er wordt met WCS een geotiffbestand opgehaald met hoogtedata met een resolutie van 50 cm. Vervolgens wordt deze data hieruit gelezen. Daar wordt een toposurface gemaakt m.b.v. deze hoogtedata.
+
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/4%AHN3.gif]]
