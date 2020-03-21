@@ -2,6 +2,8 @@
 
 [[Download onderstaande scripts|https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland.zip]]
 
+[[Voorbeelden van GIS data]]
+
 **1 Geocoding & views**
 * Create views
 * Bepaal locatie m.b.v. Revit Site Location
