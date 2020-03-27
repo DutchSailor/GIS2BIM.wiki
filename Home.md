@@ -1,3 +1,5 @@
+[[Changelog]]
+
 [[Nodes version 0.11]](Packagename: GIS2BIM for Dynamo 2.x): Current Version
 
 [[Workflows 2.x]]
