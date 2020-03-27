@@ -142,3 +142,52 @@ Several
 * Some debugging in CreateBoundingbox.
 * CreateBoundingboxLATLONG has higher precision.
 * Grouping of Nodes is changed.
+
+## Changes 0.4
+
+**New nodes:**
+* **TransformCRS_epsg**
+* **SearchCRS**
+* **HawaiGeoservicesLibrary**
+* **SouthAfricaGeoservicesLibrary**
+* **ArcGIS_REST_API_QUERY**
+* **ArcGISJSONtoPolygons**
+* **SuggestLocationdata**(Thanks to Ekko)
+* **WebRequestWMS2**(Thanks to Ekko)
+
+**Changes to nodes:**
+
+* CreateBoundingbox has extra outputs for boundingbox for ArcGIS webrequests.
+* Solved bugs in the LASZIPCommands.
+* Solved bug in KadasterPercelen.
+* Solved bug in DownloadAHN-node
+* Solved bug in KadasterPercelen with XML-node/Xpathstring
+* Solved bug in LASZIPCommands
+* Solved bug in KadasterBAG example worksheet
+
+**Other**
+* Extra example dynamo workspaces
+
+## Changes 0.3
+
+**New nodes:**
+* OSM3DBuilding
+* GetSharedCoordinate
+
+**Changes to nodes:**
+* GeoservicesLibraryNetherlands is extended
+* CreatePointsPolygonFromGMLxy: xml-tagname replaced to xpathstring
+* CreatePointsPolygonFromGMLxyz: xml-tagname replaced to xpathstring
+* CreatePointFromGML: xml-tagname replaced to xpathstring
+* KadasterPercelen: xml-tagname replaced to xpathstring
+* KadasterHouseNumbers: xml-tagname replaced to xpathstring
+* DownloadAHN
+
+**Other**
+* Exampleworkspaces combined with data-shapes and dyno
+* SetLocationData
+* KadasterBAG
+* BGT
+* Arealphoto 2016
+* Ruimtelijke plannen
+* No depencies anymore on Lunchbox
