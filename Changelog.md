@@ -9,7 +9,7 @@ DOCUMENTATION UPDATE IN PROGRESS
 * CompanySettings
 
 **Changes to nodes:**
-
+* New Dutch Cadastreserver V4 implemented.
 * All nodes renamed due to namegivingpolicies in Dynamo 2.x
 * Several incorrect nodenames changed.
 * Wiki restructured.
