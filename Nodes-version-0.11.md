@@ -10,6 +10,7 @@ DOCUMENTATION UPDATE IN PROGRESS
 
 **Changes to nodes:**
 
+* Cadasterserver V4 implemented for the Netherlands.(old server is not working anymore)
 * All nodes renamed due to namegivingpolicies in Dynamo 2.x
 * Several incorrect nodenames changed.
 * Wiki restructured.
