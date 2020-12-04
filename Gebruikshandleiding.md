@@ -2,7 +2,7 @@
 **Inleiding**
 * Dynamoversie: 2.3
 * Revitversie: 2020.2
-* GIS2BIM-versie: 0.11.10
+* GIS2BIM-versie: GIS2BIM for Dynamo 2.x: 0.11.10
 
 **Gebruikte packages naast GIS2BIM**
 * Clockwork for Dynamo 2.x
@@ -15,7 +15,7 @@
 
 **Implementie**
 * Revit 2020.2+Dynamo 2.3
-* Installeer GIS2BIM for Dynamo 2.x en de gebruikte packages.
+* Installeer **GIS2BIM for Dynamo 2.x**(en dus niet GIS2BIM) en de gebruikte packages.
 * Plaats de settingsnode in Dynamo'.
 * Pas de node aan met je eigen instellingen.
 
