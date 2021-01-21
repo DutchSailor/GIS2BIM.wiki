@@ -1,7 +1,6 @@
 
 To do list:
 * GDAL as nodes
-* Integrate GDAL.net probably with: https://www.nuget.org/packages/GDAL.NET/
 * BGT3D
 * BGT2D lines
 * BGT2D filled Regions
