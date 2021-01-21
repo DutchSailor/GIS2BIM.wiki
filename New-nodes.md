@@ -1,6 +1,5 @@
 
 To do list:
-* CPython node
 * GDAL as nodes
 * Integrate GDAL.net probably with: https://www.nuget.org/packages/GDAL.NET/
 * BGT3D
