@@ -25,6 +25,7 @@
 **4 3D data**
 * 3D BAG 
 * AHN3 Toposurface
+* 3D BAG V2
 
 **1 Views**
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/0.1%20Create%20Views.gif]]
@@ -40,6 +41,7 @@
 **4 3D Data** 
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/4.%20AHN3%2Bgebouwen%203D.gif]]
 
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/4.%20AHN3%2Bgebouwen%203DV2.gif]]
 
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/Example2.gif]]
 Voorbeelden
