@@ -41,7 +41,9 @@
 **4 3D Data** 
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/4.%20AHN3%2Bgebouwen%203D.gif]]
 
-[[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/4.%20AHN3%2Bgebouwen%203DV2.gif]]
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/4_BAG3D_1.gif]]
+
+[[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/4_BAG3D_2.gif]]
 
 [[https://github.com/DutchSailor/GIS2BIM/raw/master/supportfiles/Workflows2x%20Nederland/Workflows2x%20Nederland/Example2.gif]]
 Voorbeelden
