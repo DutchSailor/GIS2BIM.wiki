@@ -1,7 +1,7 @@
 
 **Inleiding**
-* Dynamoversie: 2.3
-* Revitversie: 2020.2
+* Dynamoversie: 2.x
+* Revitversie: 2020/2021
 * GIS2BIM-versie: GIS2BIM for Dynamo 2.x: 0.11.10
 
 **Gebruikte packages naast GIS2BIM**
