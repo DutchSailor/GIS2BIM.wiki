@@ -1,3 +1,5 @@
+## Changes 0.11.17(not released yet)
+* Download BGT removed(due to changes in serverstructure)
 
 ## Changes 0.11.16
 * BAG3D V2 implemented
