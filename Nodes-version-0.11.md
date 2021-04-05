@@ -1,8 +1,10 @@
-## Changes 0.11.15
 
+## Changes 0.11.16
+* BAG3D V2 implemented
+
+## Changes 0.11.15
 * GIS2BIM_ImportImageInView works now with Revit 2021, kudus to Teun de Vries.
 * Several updates in webservers and requests in GIS2BIM_NetherlandsGeoservicesLibrary.
-* BAG3D V2 implemented
 
 ## Changes 0.11
 PLEASE NOTE BIG CHANGES AND RESTRUCTURING
