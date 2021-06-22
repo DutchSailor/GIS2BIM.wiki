@@ -1,5 +1,11 @@
+
+## Changes 0.11.18
+* ImportImageInView bugfixes(thanks to Teun de Vries)
+* FilterGML bugfixes(thanks to Jochem)
+
 ## Changes 0.11.17(not released yet)
-* Download BGT removed(due to changes in serverstructure)
+* Bugfixes
+* Luchtfoto 2020 server added
 
 ## Changes 0.11.16
 * BAG3D V2 implemented
