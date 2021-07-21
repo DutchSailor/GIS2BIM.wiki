@@ -1,9 +1,11 @@
+## Changes 0.11.19
+* Luchtfoto servernames changed.
 
 ## Changes 0.11.18
 * ImportImageInView bugfixes(thanks to Teun de Vries)
 * FilterGML bugfixes(thanks to Jochem)
 
-## Changes 0.11.17(not released yet)
+## Changes 0.11.17
 * Bugfixes
 * Luchtfoto 2020 server added
 
