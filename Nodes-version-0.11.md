@@ -1,3 +1,7 @@
+## Changes 0.11.20(not released yet)
+* CreateBoundingBox expanded with PolygonString.
+* GIS2BIM_GetWebServerData for getting servernames and querystrings from the GIS2BIM repository.
+
 ## Changes 0.11.19
 * Luchtfoto servernames changed.
 
