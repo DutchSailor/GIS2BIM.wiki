@@ -1,6 +1,9 @@
-## Changes 0.11.20(not released yet)
+## Changes 0.11.21
 * CreateBoundingBox expanded with PolygonString.
 * GIS2BIM_GetWebServerData for getting servernames and querystrings from the GIS2BIM repository.
+* Several bugfixes.
+* GIS2BIM_BGTGeometry improved
+* GIS2BIM_DownloadBGT with new BGT API server(Dynamo 2.8 required)
 
 ## Changes 0.11.19
 * Luchtfoto servernames changed.
