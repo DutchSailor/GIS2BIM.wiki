@@ -1,28 +1,3 @@
-## Changes 0.11.21
-* CreateBoundingBox expanded with PolygonString.
-* GIS2BIM_GetWebServerData for getting servernames and querystrings from the GIS2BIM repository.
-* Several bugfixes.
-* GIS2BIM_BGTGeometry improved
-* GIS2BIM_DownloadBGT with new BGT API server(Dynamo 2.8 required)
-
-## Changes 0.11.19
-* Luchtfoto servernames changed.
-
-## Changes 0.11.18
-* ImportImageInView bugfixes(thanks to Teun de Vries)
-* FilterGML bugfixes(thanks to Jochem)
-
-## Changes 0.11.17
-* Bugfixes
-* Luchtfoto 2020 server added
-
-## Changes 0.11.16
-* BAG3D V2 implemented
-
-## Changes 0.11.15
-* GIS2BIM_ImportImageInView works now with Revit 2021, kudus to Teun de Vries.
-* Several updates in webservers and requests in GIS2BIM_NetherlandsGeoservicesLibrary.
-
 ## Changes 0.11
 PLEASE NOTE BIG CHANGES AND RESTRUCTURING
 DOCUMENTATION UPDATE IN PROGRESS
