@@ -15,7 +15,7 @@
 * Alle gebruikersinstellingen(teksttype, lijnstijlen, filled regions familytemplatepaths, shared parameternamen, materiaalnamen)  voor de graphs worden uitgelezen uit GIS2BIM_CompanySettings. Je hoeft dus alleen deze node aan te passen naar je eigen Revittemplate instellingen en vervolgens op te slaan. 
 
 **Implementie**
-* Revit 2020.2+Dynamo 2.3
+* Revit 2020.2+Dynamo 2.3: Gebruik hiervoor 
 * Installeer **GIS2BIM for Dynamo 2.x**(en dus niet GIS2BIM) en de gebruikte packages.
 * Plaats de settingsnode in Dynamo'.
 * Pas de node aan met je eigen instellingen.
