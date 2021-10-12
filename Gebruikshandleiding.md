@@ -6,9 +6,9 @@
 
 **Gebruikte packages naast GIS2BIM**
 * Clockwork for Dynamo 2.x
-* Datashapes
+* Data-shapes
 * Springnodes
-* Mesh Toolkit(voor 3D BAG V2)
+* MeshToolkit (voor 3D BAG V2)
 
 **Belangrijk**
 * Sla een project altijd op. Anders werken de scripts niet. Het defaultpad om afbeeldingen tijdelijk op de te slaan is namelijk in dezelfde map als het revit-project.
