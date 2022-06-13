@@ -1,3 +1,6 @@
+## Changes 0.11.24
+* Servernames updated(o.a. BAG)
+
 ## Changes 0.11.22
 * Bugfixes GIS2BIM_DownloadBGT
 
